@@ -1,0 +1,95 @@
+{
+  "version": 2,
+  "date": "2026-12-03",
+  "generated": "08:55 IST",
+  "headline": "After two down days, the night brought better news: GIFT Nifty points to an open about 170 points higher, oil is cheaper and most of Asia is up. But the RBI is widely expected to raise rates tomorrow, and option sellers are blocking the way between 25,700 and 26,000, so a bounce may run out of room.",
+  "mood": {"label": "Mixed", "tone": "mixed", "confidence": "Low",
+           "why": "The dashboard's four checks add up to a bias of about −2 out of ±100, so neutral, with only 1 of 4 checks agreeing; the trend is strong but the option and futures data lean negative. Overnight data as of 08:46 IST."},
+  "key_points": [
+    {"tone": "good", "text": "GIFT Nifty (the overnight Nifty contract traded in Gujarat) was near 25,905 around 08:30 IST, **about 0.65% above** yesterday's Nifty close of 25,670, so a higher open looks likely."},
+    {"tone": "mixed", "text": "My call: a **small bounce, not a full recovery**. The night helps, but the RBI rate decision tomorrow and heavy bets against a rise at 25,700–26,000 should cap it. Confidence is low."},
+    {"tone": "good", "text": "Foreign investors (FIIs) bought ₹1,288 crore of Indian shares yesterday, their **16th buying day** in a row, and Indian funds bought ₹2,268 crore more. The fall was not driven by big money leaving."},
+    {"tone": "bad", "text": "In index futures, FIIs added more bets on a fall: only **22.8%** of their positions are bets on a rise, down from 34% two weeks ago."},
+    {"tone": "mixed", "text": "Economists expect the RBI to **raise its rate by 0.25%** to 5.75% at 10:00 tomorrow, after October inflation hit 6.09%. That is a reason for traders to stay careful today."}
+  ],
+  "sections": [
+    {"id": "overnight", "title": "What changed overnight", "tone": "good",
+     "summary": "The night was mostly kinder than yesterday's close, which works against the two-day fall.",
+     "points": [
+       {"tone": "good", "text": "GIFT Nifty rose about 170 points to roughly **25,905**, which points to a gap-up open. This is a model of the open, not a promise."},
+       {"tone": "good", "text": "Brent crude fell **1.1%** since India closed, to about $95. India buys most of its oil, so cheaper oil helps, and oil worries were one reason given for yesterday's fall."},
+       {"tone": "good", "text": "Asia is mostly up this morning: Korea **+2.4%**, Japan +1.4%, Taiwan +1.3%. Hong Kong is the exception at −0.7%."},
+       {"tone": "mixed", "text": "US stocks were flat (S&P 500 −0.04%) and tech-heavy Nasdaq fell 0.45% as AI and chip stocks paused, but Nasdaq futures are up **0.4%** this morning."},
+       {"tone": "good", "text": "ICICI Bank's US-listed shares rose **2.7%** and HDFC Bank's 0.8%, a good sign for banks, which led yesterday's fall. Infosys's US shares slipped 0.3%."},
+       {"tone": "bad", "text": "The dollar rose another 0.3% to a **one-year high**. A strong dollar usually pulls foreign money out of countries like India. Gold also rose 1.3%."}
+     ]},
+    {"id": "setup", "title": "Bounce or continuation?", "tone": "mixed",
+     "summary": "I lean towards a modest bounce at the open that struggles to hold above 25,900–26,000; confidence is low.",
+     "points": [
+       {"tone": "good", "text": "For a bounce: overnight news improved (oil down, Asia up, GIFT Nifty up), FIIs and Indian funds both bought shares, and the fall was only **1.8%** from the 26,150 high, a normal dip inside a strong rise."},
+       {"tone": "good", "text": "The put-call ratio for next Tuesday's expiry (bets on a fall compared with bets on a rise) is **0.68**, low enough that the dashboard treats the mood as gloomy, which often comes before a bounce."},
+       {"tone": "bad", "text": "For more falling: FIIs keep adding bets on a fall in futures, and professional traders cut their bets on a rise sharply (their share of rising bets fell **11 points** to 38%)."},
+       {"tone": "bad", "text": "Option sellers wrote a huge number of calls (bets the index stays below a level) at **25,700**, right at the market. That builds a ceiling just above where Nifty closed."},
+       {"tone": "neutral", "text": "What would prove me wrong: Nifty slipping back below 25,600 early, or a close below **25,500**, would mean the fall is continuing, not bouncing."}
+     ]},
+    {"id": "picture", "title": "The big picture", "tone": "mixed",
+     "summary": "The trend is still clearly up, but the short-term option and futures data have turned cautious.",
+     "points": [
+       {"tone": "good", "text": "Nifty is above its 20-day (25,343), 50-day and 200-day averages, with higher highs and higher lows. The trend check scores the **maximum +2**."},
+       {"tone": "good", "text": "Nifty has climbed from 22,232 to 26,150 in about seven weeks, so a two-day pullback is not unusual after a run that big."},
+       {"tone": "bad", "text": "Yesterday futures fell 0.9% while open positions barely changed, which the dashboard reads as people **quietly closing bets on a rise** (a mild negative)."},
+       {"tone": "bad", "text": "The put-call ratio across strikes fell from 1.02 to **0.85** in five sessions. Fewer sellers are betting that the market will hold up, which scores −1."},
+       {"tone": "mixed", "text": "India VIX (expected swings) is **16.1**, higher than 69% of the past year. Options are on the pricey side ahead of the RBI."}
+     ]},
+    {"id": "investors", "title": "What big investors are doing", "tone": "mixed",
+     "summary": "FIIs are buying shares but betting against the index in futures, and that split is the key tension.",
+     "points": [
+       {"tone": "good", "text": "FIIs bought shares for the **16th session** in a row. Their November buying was large, often ₹5,000–15,000 crore a day."},
+       {"tone": "mixed", "text": "But yesterday's ₹1,288 crore is much smaller than their recent average of about **₹6,700 crore** a day. The buying is slowing down."},
+       {"tone": "good", "text": "Indian funds (DIIs) bought **₹2,268 crore**, so local money stepped in on the dip."},
+       {"tone": "bad", "text": "In index futures, FIIs hold about **90,000 more bets on a fall** than on a rise, and added about 5,000 more yesterday. This can be a hedge for their share buying, so it is not proof they expect a crash."}
+     ]},
+    {"id": "world", "title": "What the world is telling India", "tone": "mixed",
+     "summary": "Oil is helping, but the strong dollar and high US bond rates are working against India.",
+     "points": [
+       {"tone": "good", "text": "Brent crude is down **8%** over the past month, which lowers India's import bill and helps inflation."},
+       {"tone": "bad", "text": "The US dollar index is at **105**, its highest in a year and up 6% in three months. That usually draws money away from emerging markets."},
+       {"tone": "bad", "text": "The US 10-year bond rate is **5.08%**, up 0.23 points this week. Safe US bonds paying that much compete with Indian shares for foreign money."},
+       {"tone": "neutral", "text": "The rupee was about **92.98** per dollar at the last reading; I couldn't confirm a fresh morning figure."}
+     ]},
+    {"id": "results", "title": "Company results", "tone": "neutral",
+     "summary": "Results season is over, so company news is not a big driver today.",
+     "points": [
+       {"tone": "neutral", "text": "No Nifty 50 company filed results in the last 7 days. The nine filings were small companies such as E2E Networks and Precot."},
+       {"tone": "neutral", "text": "E2E Networks reported revenue up about **410%** from a year ago, with a profit after a loss last year."},
+       {"tone": "neutral", "text": "No Nifty 50 results are scheduled in the next two weeks, so big moves will come from rates, oil and money flows."}
+     ]},
+    {"id": "ahead", "title": "What could change the picture", "tone": "mixed",
+     "summary": "Three big events in a week: the RBI tomorrow, US jobs data tomorrow night, and the US Fed next week.",
+     "points": [
+       {"tone": "bad", "text": "**RBI decision, Fri 4 Dec, 10:00.** A rate rise is widely expected. A bigger rise, or warnings of more hikes, would hurt banks and borrowers. A pause would be a positive surprise."},
+       {"tone": "mixed", "text": "**US jobs report, Fri 4 Dec, 19:00 IST.** Strong numbers could push US bond rates and the dollar higher, which is bad for FII flows."},
+       {"tone": "mixed", "text": "**US Fed decision, early Thu 10 Dec IST.** The Fed's range is 3.75–4.00%, higher than six months ago. Any hint of more rises would strengthen the dollar."},
+       {"tone": "neutral", "text": "India's CPI inflation on **14 Dec** will show whether the RBI needs to keep raising rates."}
+     ]}
+  ],
+  "levels": {"ceiling": 26000, "floor": 25700, "note": "Nifty closed just under the 25,700 put floor, so the floor is being tested; a close above 26,000 would break the call ceiling and restart the uptrend, while a close below 25,500 (the next big put level) would signal a deeper fall."},
+  "watch": [
+    {"time": "09:15", "text": "Does the gap-up hold? Watch whether Nifty stays above 25,700 after the first 30 minutes."},
+    {"time": "", "text": "Bank stocks, which led yesterday's fall. ICICI's US shares rose 2.7% overnight."},
+    {"time": "", "text": "FII cash buying today. Another small figure would confirm their buying is slowing."},
+    {"time": "14:30", "text": "ECB President Lagarde speaks; may move the dollar."},
+    {"time": "20:30", "text": "US services survey (ISM). A strong reading could lift US bond rates."}
+  ],
+  "bottom_line": "The night brought better news: oil is cheaper, Asia is up and GIFT Nifty points to a gap-up of about 170 points. The bigger trend is still up and FIIs are still buying shares, but they are betting against the index in futures, and option sellers have built a wall of bets against a rise at 25,700–26,000. My read is a modest bounce that struggles to clear 26,000 before the RBI decision tomorrow, and the dashboard's own score is neutral with low agreement. The main risk is a firm RBI message or a stronger dollar; a close below 25,500 would mean the fall is continuing.",
+  "sources": [
+    {"title": "Business Standard: Stock Market LIVE, 3 Dec (GIFT Nifty, Asia, Brent)", "url": "https://www.business-standard.com/markets/news/stock-market-live-december-3-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-126120300075_1.html"},
+    {"title": "Bazaarwatch: GIFT Nifty live, 08:31 IST", "url": "https://bazaarwatch.in/"},
+    {"title": "The Hawk: Sensex and Nifty closing, 2 Dec 2026", "url": "https://www.thehawk.in/share-market-today/2026-12-02"},
+    {"title": "Kotak Neo: Closing bell, 2 Dec 2026", "url": "https://www.kotakneo.com/news/market-news/sensex-nifty-close-lower-for-second-day/"},
+    {"title": "InvestingLive: US stocks close mixed, Nasdaq slips", "url": "https://investinglive.com/stocks/us-stocks-close-mixed-as-dow-rises-and-nasdaq-slips"},
+    {"title": "Yahoo Finance/Reuters: Nasdaq falls as AI recovery pauses", "url": "https://finance.yahoo.com/markets/stocks/articles/nasdaq-futures-slip-ai-rebound-105440990.html"},
+    {"title": "NewsBytes: Economists expect RBI to raise repo rate by 0.25% in December", "url": "https://www.newsbytesapp.com/news/business/rbi-to-raise-repo-rate-by-25bps-in-december-survey/story"},
+    {"title": "Dashboard data: NSE option chain, participant positions, FII/DII flows (published 08:46 IST)", "url": "https://github.com/prathamgupta0051-arch/nifty-desk"}
+  ]
+}
