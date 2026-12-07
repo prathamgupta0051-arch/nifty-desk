@@ -1,0 +1,250 @@
+{
+  "version": 2,
+  "date": "2026-12-07",
+  "generated": "08:55 IST",
+  "headline": "A big fall in US tech stocks on Friday night is the main overnight news, but GIFT Nifty still points to a flat-to-slightly-higher start. Expect Nifty to stay inside 25,500 to 26,000 before Tuesday's expiry and Wednesday's US Fed decision.",
+  "mood": {
+    "label": "Mixed",
+    "tone": "mixed",
+    "confidence": "Low",
+    "why": "The dashboard's score is +29 (mildly positive), but only 2 of its 4 checks agree, and the weekend news from the US was bad. Data as of 08:46 IST: Friday's Indian close plus overnight prices."
+  },
+  "key_points": [
+    {
+      "tone": "bad",
+      "text": "Overnight: the US Nasdaq fell **2.4%** on Friday and Taiwan is down about 4% this morning, after a report that OpenAI's sales have stalled and weak US jobs data hurt AI and chip stocks."
+    },
+    {
+      "tone": "good",
+      "text": "GIFT Nifty is at about **25,890**, slightly up from its own last close, so the early signal for India is calm. India has few AI chip companies, so it may be hit less than Taiwan or Korea."
+    },
+    {
+      "tone": "mixed",
+      "text": "My call: a **sideways day** is more likely than a strong move either way. Confidence is low. Friday's rise was small (+0.2%), so there is no big bounce or big fall to follow through on."
+    },
+    {
+      "tone": "good",
+      "text": "The trend is still up: Nifty at **25,699** is above its 20, 50 and 200-day averages and is making higher highs and higher lows."
+    },
+    {
+      "tone": "bad",
+      "text": "Option sellers added large new bets that Nifty stays **below 26,000** this week, so the upside looks capped for now."
+    }
+  ],
+  "sections": [
+    {
+      "id": "overnight",
+      "title": "What changed overnight",
+      "tone": "bad",
+      "summary": "The night brought bad news from US tech, but oil and US bond rates eased, and GIFT Nifty is not showing panic, so Friday's small gain may roughly hold at the open.",
+      "points": [
+        {
+          "tone": "bad",
+          "text": "The US S&P 500 fell 1.5% and the Nasdaq fell **2.4%** on Friday. US chip stocks dropped 6.4% after reports that OpenAI's revenue was flat for two months and that Nvidia will delay a quarterly filing."
+        },
+        {
+          "tone": "mixed",
+          "text": "Asia this morning: Taiwan is down **3.9%**, while Japan, Hong Kong and China are roughly flat and Korea is up 0.5% after a big fall on Friday. US futures are down only 0.1%, so the selling has slowed."
+        },
+        {
+          "tone": "good",
+          "text": "GIFT Nifty (Nifty futures traded overnight) is near **25,890**, up about 0.2% from its own last close. It normally trades a bit above Nifty's 25,699 close, so this points to a flat-to-slightly-higher open, not a fall."
+        },
+        {
+          "tone": "good",
+          "text": "Brent crude is at $92.9, **down 0.9%** since Thursday evening and 5.5% lower over a month. The US 10-year bond rate eased to 5.04%. Cheaper oil and lower US rates both help India."
+        }
+      ]
+    },
+    {
+      "id": "setup",
+      "title": "Bounce or continuation?",
+      "tone": "mixed",
+      "summary": "Friday was a small up day, so neither a bounce nor a follow-through is strongly set up; I expect a sideways session, with low confidence.",
+      "points": [
+        {
+          "tone": "good",
+          "text": "For holding up: Nifty's trend is up, India's fear gauge (India VIX) is calm at 15 and falling, and FIIs cut their bets on a fall in index futures on Friday."
+        },
+        {
+          "tone": "bad",
+          "text": "Against: the US selling was broad and fresh, Indian IT companies sell heavily to US tech clients, and option sellers built a strong ceiling at **26,000**."
+        },
+        {
+          "tone": "neutral",
+          "text": "What would prove me wrong: a break below the **25,500** floor with heavy FII selling would mean the US fall is spreading to India. A close above 26,000 would mean buyers are in control."
+        }
+      ]
+    },
+    {
+      "id": "picture",
+      "title": "The big picture",
+      "tone": "mixed",
+      "summary": "The longer trend is healthy, but the short-term option data shows a lid on prices.",
+      "points": [
+        {
+          "tone": "good",
+          "text": "Price check score is **+2** (the maximum). Nifty is above all three averages: 20-day at 25,485, 50-day at 23,947 and 200-day at 23,999."
+        },
+        {
+          "tone": "bad",
+          "text": "Option check is **−0.91**. Fresh call selling at 25,800 to 26,200 shows sellers expect Nifty to stay below those levels."
+        },
+        {
+          "tone": "neutral",
+          "text": "Overall bias is **+29**, mildly bullish, but only 2 of 4 checks agree, so conviction is low. Volatility is in the middle range (India VIX 15, 60th percentile of the past year) and falling."
+        }
+      ]
+    },
+    {
+      "id": "investors",
+      "title": "What big investors are doing",
+      "tone": "neutral",
+      "summary": "Foreign investors have stopped their big November buying, but they are not selling hard either.",
+      "points": [
+        {
+          "tone": "neutral",
+          "text": "On Friday FIIs sold a net **₹456 crore** in cash shares, which is small next to their normal daily size of about ₹6,391 crore. Domestic funds (DIIs) bought ₹743 crore."
+        },
+        {
+          "tone": "mixed",
+          "text": "FII buying has slowed sharply, from ₹4,000 to ₹10,000 crore a day in late November to under ₹1,300 crore a day in December. December so far is still **+₹1,436 crore**."
+        },
+        {
+          "tone": "good",
+          "text": "In index futures FIIs still hold more bets on a fall than on a rise, but their long share rose to **24%** from 22%. They also dropped many put options (bets on a fall)."
+        }
+      ]
+    },
+    {
+      "id": "world",
+      "title": "What the world is telling India",
+      "tone": "mixed",
+      "summary": "Interest rates are rising both in India and in the US, which keeps a cap on how much money flows into shares.",
+      "points": [
+        {
+          "tone": "mixed",
+          "text": "On Friday RBI raised its main interest rate by **0.5%** to 6%, more than the 0.25% most expected, because inflation went above 6%. Banks still rose, and Nifty ended the day up."
+        },
+        {
+          "tone": "bad",
+          "text": "The US Fed is expected to raise rates by 0.25% on Wednesday night; markets price this at about **94%**. Higher US rates can pull foreign money away from India."
+        },
+        {
+          "tone": "good",
+          "text": "The rupee is steady at **92.97** per dollar and is about 1.6% stronger than a month ago. That makes India less risky for foreign investors."
+        }
+      ]
+    },
+    {
+      "id": "results",
+      "title": "Company results",
+      "tone": "neutral",
+      "summary": "No Nifty 50 company reported this week, so results won't move the index today.",
+      "points": [
+        {
+          "tone": "neutral",
+          "text": "The results season is nearly over. Only 9 small companies filed in the last 7 days, and none are in the Nifty 50."
+        },
+        {
+          "tone": "good",
+          "text": "Chennai Petroleum's profit rose **212%** from last year to ₹2,247 crore on 10% higher revenue."
+        },
+        {
+          "tone": "mixed",
+          "text": "E2E Networks, an Indian AI cloud company, grew revenue **411%** in its last filing. After Friday's US AI sell-off, it may face selling pressure today (my read)."
+        }
+      ]
+    },
+    {
+      "id": "ahead",
+      "title": "What could change the picture",
+      "tone": "mixed",
+      "summary": "Three big events land this week, so moves today may be small and quickly reversed.",
+      "points": [
+        {
+          "tone": "mixed",
+          "text": "Tuesday 8 Dec: weekly Nifty options expire. The biggest call bets are at **26,000** and put bets at 25,500, which often keeps the index between them."
+        },
+        {
+          "tone": "bad",
+          "text": "Thursday 10 Dec, 00:30 IST: the US Fed decision. A rate hike is expected; a hint of **more hikes in 2027** would hurt foreign flows to India."
+        },
+        {
+          "tone": "mixed",
+          "text": "Monday 14 Dec, 16:00 IST: India's inflation data. Another reading above **6%** would mean more RBI rate hikes are likely."
+        }
+      ]
+    }
+  ],
+  "levels": {
+    "ceiling": 26000,
+    "floor": 25500,
+    "note": "A close above 26,000 would mean call sellers have given up and the uptrend is resuming; a close below 25,500 would break the floor that moved up from 25,300 on Friday and would turn the short-term picture negative."
+  },
+  "watch": [
+    {
+      "time": "09:15",
+      "text": "The open versus GIFT Nifty's ~25,890. A weaker open would show the US tech fall is reaching India."
+    },
+    {
+      "time": "",
+      "text": "IT stocks (Infosys, TCS, HCL Tech). They are the most exposed to the US AI and tech sell-off."
+    },
+    {
+      "time": "",
+      "text": "FII cash figures this evening. A sale far above ₹6,400 crore would signal that the November buying has turned."
+    },
+    {
+      "time": "",
+      "text": "Tuesday 8 Dec weekly expiry, with 25,500 and 26,000 as the main levels."
+    },
+    {
+      "time": "00:30",
+      "text": "Thursday 10 Dec: US Fed rate decision and outlook for 2027."
+    }
+  ],
+  "bottom_line": "The trend in Indian stocks is still up and the dashboard is mildly positive (+29), but only 2 of its 4 checks agree, so confidence is low. The weekend brought a sharp fall in US tech and Taiwan, yet GIFT Nifty, lower oil and lower US bond rates suggest India may hold up better. I expect Nifty to stay mostly between 25,500 and 26,000 ahead of Tuesday's expiry and the Fed on Wednesday night. The main risk is the AI sell-off spreading into Indian IT stocks and turning FIIs into heavy sellers.",
+  "sources": [
+    {
+      "title": "Moneycontrol via TradingView: First Tick, global cues for 7 Dec (GIFT Nifty)",
+      "url": "https://www.tradingview.com/news/moneycontrol:12dbac6d5094b:0-first-tick-top-global-cues-to-watch-in-today-s-trade/"
+    },
+    {
+      "title": "Business Standard: Stock market live, 7 Dec 2026",
+      "url": "https://www.business-standard.com/amp/markets/news/stock-market-live-december-7-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-ipo-today-126120700064_1.html"
+    },
+    {
+      "title": "Yahoo Finance: US stocks sink as AI sell-off deepens, 4 Dec",
+      "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-4-dow-sp-500-nasdaq-openai-november-jobs-report-140951828.html"
+    },
+    {
+      "title": "SiliconANGLE: Nvidia and OpenAI news send tech stocks lower",
+      "url": "https://siliconangle.com/2026/12/04/nvidia-openai-earnings-revelations-send-tech-stocks-lower/"
+    },
+    {
+      "title": "investingLive: Asian stocks slide, Taiwan down 4%",
+      "url": "https://investinglive.com/stock-market-update/asian-stocks-slide-as-friday-s-ai-rout-and-surprise-us-jobs-drop-spill-over-taiwan-down-4/"
+    },
+    {
+      "title": "Forbes India: RBI hikes repo rate by 50 bps to 6%",
+      "url": "https://www.forbesindia.com/business/economy/rbi-mpc-live-repo-rate-inflation-gdp-december-2026-governor-sanjay-malhotra-rate-decision-liveblog/3001352"
+    },
+    {
+      "title": "Bloomberg: Indian bonds fall after surprise RBI hike",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-04/indian-bonds-drop-as-rbi-surprises-with-50-basis-point-rate-hike"
+    },
+    {
+      "title": "Business Recorder: Rupee holds ground after RBI hike",
+      "url": "https://www.brecorder.com/news/40452094/outsized-rbi-rate-hike-helps-indian-indian-rupee-hold-ground-in-face-of-firmer-dollar"
+    },
+    {
+      "title": "CNBC: Fed rate hike in December, what to know",
+      "url": "https://www.cnbc.com/2026/11/25/fed-december-rate-hike-consumer-impact.html"
+    },
+    {
+      "title": "Nifty Positioning Desk data (NSE, CNBC, NSDL feeds), updated 07 Dec 2026 08:46 IST",
+      "url": "https://github.com/prathamgupta0051-arch/nifty-desk"
+    }
+  ]
+}
