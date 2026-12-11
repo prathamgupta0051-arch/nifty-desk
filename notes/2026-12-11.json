@@ -1,0 +1,96 @@
+{
+  "version": 2,
+  "date": "2026-12-11",
+  "generated": "08:48 IST",
+  "headline": "A big sell-off in US and Asian stocks overnight points to a lower open for Nifty today, after it fell 0.94% to 25,719 yesterday. Steady buying by foreign and Indian funds may soften the fall, but the night's news is clearly bad.",
+  "mood": {"label": "Negative", "tone": "bad", "confidence": "Medium",
+           "why": "The dashboard's checks (built on yesterday's close) lean mildly positive at +30, but only 2 of 4 agree, and the overnight global fall works against them. Overnight data as of 08:46 IST."},
+  "key_points": [
+    {"tone": "bad", "text": "US stocks fell hard after India closed: the S&P 500 lost **2.9%** and the Nasdaq 3%, on worries about US inflation, more Fed rate rises and doubts about AI spending."},
+    {"tone": "bad", "text": "Asia is falling this morning: Taiwan down 5.2%, Korea down **4.5%**, Japan down 3.2%. GIFT Nifty (the overnight Nifty futures) is near 25,630–25,670, below yesterday's close."},
+    {"tone": "mixed", "text": "My call: **continuation**, meaning more weakness today, with medium confidence. Yesterday's fall was not deep enough, and bets on a fall are not crowded enough, to expect a quick bounce."},
+    {"tone": "good", "text": "The cushion: foreign funds (FIIs) bought **₹4,986 crore** of Indian shares yesterday even as Nifty fell, and Indian funds (DIIs) bought ₹3,944 crore more."},
+    {"tone": "good", "text": "Oil fell 1.6% and gold 2.5% since India closed, and US bond rates eased a little. That helps India, but it is a small offset to the stock sell-off."}
+  ],
+  "sections": [
+    {"id": "overnight", "title": "What changed overnight", "tone": "bad",
+     "summary": "The night brought clearly worse news for the Indian open, and it adds to yesterday's fall instead of reversing it.",
+     "points": [
+       {"tone": "bad", "text": "The data shows the S&P 500 is **1.1%** lower than at the evening snapshot after India closed, and the Nasdaq 1.2% lower. Nearly every US stock fell, with chip and AI names hit hardest."},
+       {"tone": "bad", "text": "US futures are still falling this morning (S&P futures down 0.5%, Nasdaq futures down **1%**), so there is no sign of calm yet."},
+       {"tone": "bad", "text": "Asia is down across the board: Taiwan 5.2%, Korea **4.5%** (Korea briefly paused computer-driven selling), Japan 3.2%, Hong Kong 1.7%, China 1.2%."},
+       {"tone": "bad", "text": "Indian shares listed in the US fell: Wipro down 4%, Infosys down **2.9%**, HDFC Bank down 2.2%. This suggests IT stocks could open weak in India."},
+       {"tone": "good", "text": "Brent crude is down **1.6%** to $88.3 since India closed, and the US 10-year bond rate slipped to 4.89%. Cheaper oil and lower US rates both help India. The dollar is about flat."}
+     ]},
+    {"id": "setup", "title": "Bounce or continuation?", "tone": "bad",
+     "summary": "My read is continuation: a lower open and a weak day are more likely than a bounce, with medium confidence.",
+     "points": [
+       {"tone": "bad", "text": "For continuation: the overnight news is fresh and bad, and global markets are falling this morning. Yesterday's 0.94% fall left Nifty **above** its 20-day average, so it is not an oversold, multi-month low that usually bounces."},
+       {"tone": "mixed", "text": "Bets on a fall are not crowded: FIIs hold **26%** of their index-futures bets on a rise, well above the under-10% zone where a rush to close bets on a fall has often sparked rallies."},
+       {"tone": "good", "text": "For a bounce: FIIs and Indian funds both bought yesterday, and the put-call ratio (bets on a fall compared with bets on a rise) is **0.77**, close to the 0.7 level where fear is often overdone."},
+       {"tone": "good", "text": "India VIX (the expected-swing gauge) is calm at 14.5, so Indian traders were not panicking at yesterday's close. Cheaper oil also helps."},
+       {"tone": "mixed", "text": "What would prove me wrong: if Nifty opens lower but climbs back above **25,800** and holds, buyers are stronger than the global mood."}
+     ]},
+    {"id": "picture", "title": "The big picture", "tone": "mixed",
+     "summary": "The trend is still up, but the dashboard's signal is weak and was set before the overnight fall.",
+     "points": [
+       {"tone": "good", "text": "The data shows Nifty at 25,719 is above its 20-day (25,646), 50-day (24,169) and 200-day (24,003) averages, with higher highs and higher lows. The trend step scores the full **+2**."},
+       {"tone": "bad", "text": "In futures, price fell and the number of open contracts fell **3%**. This reads as buyers closing bets on a rise (score −0.5)."},
+       {"tone": "mixed", "text": "Options: more puts were sold at 25,200–25,400, building a floor, and the model reads the jump in calls at 26,000–26,300 as buying (score **+1.2**). My read: on a down day, many of those calls are more likely sellers building a ceiling, so treat this score with care."},
+       {"tone": "mixed", "text": "Overall bias is **+30** (mildly positive), but only 2 of 4 steps agree, so conviction is low. Volatility is mid-range (56th percentile of the past year), and flat."}
+     ]},
+    {"id": "investors", "title": "What big investors are doing", "tone": "good",
+     "summary": "Both foreign and Indian funds are buying, which is the strongest support the market has right now.",
+     "points": [
+       {"tone": "good", "text": "FIIs bought **₹4,986 crore** net yesterday, their second buying day, and almost as much as their normal daily amount of ₹5,330 crore. I couldn't confirm why they bought on a falling day."},
+       {"tone": "good", "text": "Indian funds bought ₹3,944 crore. This month they have bought **₹24,406 crore**, while FIIs are only about flat (₹287 crore)."},
+       {"tone": "mixed", "text": "In index futures, FIIs still hold more bets on a fall than on a rise (26% on a rise), but that share is up from 22% on Dec 3. They are slowly reducing their bets on a fall."},
+       {"tone": "neutral", "text": "In the second half of November, FIIs put **₹40,216 crore** into financial stocks and pulled money out of metals (₹4,446 crore) and capital goods (₹2,970 crore)."}
+     ]},
+    {"id": "world", "title": "What the world is telling India", "tone": "bad",
+     "summary": "Higher US rates and a fall in global tech stocks are the main pressures; cheaper oil and a firm rupee are the main helps.",
+     "points": [
+       {"tone": "bad", "text": "The US Fed (the US central bank) raised its rate by 0.25% on Dec 9 and signalled more rises in 2027. Higher US rates tend to pull money out of markets like India."},
+       {"tone": "mixed", "text": "US inflation for November was 3.7%, down from 4.1% in October and in line with forecasts, but still high enough to keep the Fed raising rates."},
+       {"tone": "bad", "text": "The US fear gauge (VIX) jumped **26%** to 26.2, above the 25 level the dashboard treats as bad for India. The dollar index is near a 1-year high at 105.6."},
+       {"tone": "good", "text": "Brent crude is down **17%** in 3 months and the rupee is about 1% stronger over a month at 92.67 per dollar. Both ease India's import bill."},
+       {"tone": "neutral", "text": "The dashboard's macro reading is **Mixed** (4 bad signs, 3 good, score −10)."}
+     ]},
+    {"id": "results", "title": "Company results", "tone": "neutral",
+     "summary": "Few big names reported this week, so results won't drive today's market.",
+     "points": [
+       {"tone": "good", "text": "Coal India, a Nifty 50 company, filed results yesterday showing profit up **54%** and revenue up 46% from a year ago for the September quarter. I couldn't confirm analysts' forecasts or how the stock is reacting."},
+       {"tone": "good", "text": "TVS Holdings reported profit up **46%** on revenue up 39%."},
+       {"tone": "mixed", "text": "Emami grew revenue **36%** but its profit slipped 2%, so higher sales did not lift earnings."},
+       {"tone": "neutral", "text": "Most of the other 50 filings are small companies, and no big results are due today."}
+     ]},
+    {"id": "ahead", "title": "What could change the picture", "tone": "mixed",
+     "summary": "US rates and the global tech sell-off matter most this week, then India's inflation data on Monday.",
+     "points": [
+       {"tone": "mixed", "text": "Whether the US and Asian sell-off deepens or calms tonight will shape Monday. A second big US fall would make a short rally in India harder."},
+       {"tone": "mixed", "text": "Fed member Waller speaks at 00:30 IST tonight. Talk of more rate rises would hurt; a softer tone would help."},
+       {"tone": "mixed", "text": "India's CPI inflation data comes on **Monday, Dec 14 at 4 pm**. It shapes the RBI's next rate move."},
+       {"tone": "neutral", "text": "The weekly Nifty expiry is on Tuesday, Dec 15, when prices can swing sharply near the close."},
+       {"tone": "mixed", "text": "My read would be wrong if FIIs keep buying in size and Nifty holds above **25,646** (its 20-day average) despite the global fall."}
+     ]}
+  ],
+  "levels": {"ceiling": 26000, "floor": 25200, "note": "Option sellers guard 26,000 above and 25,200 below. A close above 26,000 would mean buyers have overpowered the global fall, and a close below 25,200 would mean the floor has given way and selling could speed up."},
+  "watch": [
+    {"time": "09:00", "text": "Pre-open: how far below 25,719 Nifty opens. A fall of under 0.5% would mean Indian buyers are absorbing the global news."},
+    {"time": "09:15", "text": "IT stocks (Infosys, Wipro) after their US shares fell 3–4% overnight."},
+    {"time": "", "text": "Whether Nifty holds its 20-day average near 25,646 through the day."},
+    {"time": "18:00", "text": "FII and DII buying or selling for today: a third FII buying day would be a strong sign."},
+    {"time": "00:30", "text": "Fed member Waller speaks (Saturday early hours IST)."}
+  ],
+  "bottom_line": "The dashboard was mildly positive at yesterday's close (+30, trend still up), but only 2 of 4 checks agreed and the night brought clearly bad news: a near 3% fall in US stocks and 3–5% falls in Asia. My read is a lower open and more weakness today, with medium confidence. The main risk to that read is the steady buying by both foreign and Indian funds, which could limit the fall and spark a recovery during the day.",
+  "sources": [
+    {"title": "AP via BNN Bloomberg: S&P 500 tumbles, Dow drops on Dec 10", "url": "https://www.bnnbloomberg.ca/markets/2026/12/10/the-sp-500-tumbles-2-and-the-dow-drops-1300-points-in-a-near-wipeout-on-wall-street/"},
+    {"title": "Motley Fool: Stocks tumble on inflation data and AI spending doubts (Dec 10)", "url": "https://www.fool.com/coverage/stock-market-today/2026/12/10/stock-market-today-dec-10-stocks-tumble-as-hot-inflation-data-and-ai-spending-doubts-weigh-on-markets/"},
+    {"title": "CNBC: November 2026 CPI inflation report", "url": "https://www.cnbc.com/2026/12/10/cpi-inflation-report-november-2026.html"},
+    {"title": "Business Standard live blog: GIFT Nifty slumps, Asia slides (Dec 11)", "url": "https://www.business-standard.com/markets/news/stock-market-live-december-11-nse-bse-sensex-today-nifty50-gift-nifty-rupee-today-126121100095_1.html"},
+    {"title": "Upstox: GIFT Nifty signals weak open on Dec 11", "url": "https://upstox.com/news/market-news/stocks/can-indian-stocks-recover-today-gift-nifty-futures-signal-weak-open-on-dec-11-amid-global-selloff-key-things-to-watch/article-204858/"},
+    {"title": "The Open Press: Nifty, Sensex face weak opening signals (Dec 11)", "url": "https://theopenpress.in/article/stock-market-today-december-11-2026-nifty-sensex-global-market"},
+    {"title": "investingLive: Kospi sidecar triggered, Nikkei sinks at Asia open", "url": "https://investinglive.com/stocks/korea-triggers-kospi-sidecar-as-stocks-dive-4-nikkei-sinks-3-at-asia-open/"},
+    {"title": "Nifty Positioning Desk data (NSE, CNBC, NSDL feeds), built 10 Dec 22:37 IST and 11 Dec 08:46 IST", "url": "https://github.com/prathamgupta0051-arch/nifty-desk"}
+  ]
+}
