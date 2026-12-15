@@ -1,0 +1,97 @@
+{
+  "version": 2,
+  "date": "2026-12-15",
+  "generated": "08:55 IST",
+  "headline": "The night brought mostly bad news from abroad: US stocks fell over 1% and Asian chip-heavy markets are down 2–3.5% this morning. India looks set for a soft start, but cheaper oil, a stronger rupee and calmer-than-feared inflation should limit the damage.",
+  "mood": {"label": "Mixed", "tone": "mixed", "confidence": "Low",
+           "why": "The dashboard's checks lean mildly positive (score +27, 3 of 4 agree), but they use Friday's data, and the overnight news points the other way. Overnight data as of 08:46 IST; positioning data is one session old."},
+  "key_points": [
+    {"tone": "mixed", "text": "Heads-up: the positioning data (futures, options, FII bets) is from **Friday 11 Dec**. Monday's session is missing. Monday was almost flat (Nifty +10 points to 25,932), so the picture probably hasn't changed much."},
+    {"tone": "bad", "text": "Overnight: the S&P 500 fell **1.15%** and Korea's Kospi is down 3.5% this morning, as worries about AI spending hit tech shares again."},
+    {"tone": "good", "text": "Cushions for India: Brent crude slipped another 0.9% to **$84.5** since last evening, and November inflation came in at 6.17%, below the 6.30% that was expected."},
+    {"tone": "mixed", "text": "My call: a **weak open, then a sideways day** inside the recent range, not a sharp fall. Confidence is low. A close below 25,700 would prove me wrong on the downside."},
+    {"tone": "neutral", "text": "Today is weekly expiry (the day this week's options settle), so prices can swing around the big strikes, mainly 25,500 to 26,000."}
+  ],
+  "sections": [
+    {"id": "overnight", "title": "What changed overnight", "tone": "bad",
+     "summary": "On balance the night was worse for the Indian open, and it works against Friday's rise and Monday's late recovery.",
+     "points": [
+       {"tone": "bad", "text": "US stocks gave up early gains. The S&P 500 closed **−1.15%** and the Nasdaq −1.18%, led by tech and financial shares. The US fear gauge (VIX) rose to 24.6."},
+       {"tone": "bad", "text": "Asia is red this morning: Kospi **−3.5%**, Taiwan −2.0%, Hong Kong −1.4%, Japan −0.7%. Chip-heavy markets are hit hardest, which can drag Indian IT shares too."},
+       {"tone": "good", "text": "US futures are up **0.6%** after Oracle beat forecasts (revenue up 38%). That is a small cushion, but Asia is ignoring it so far."},
+       {"tone": "good", "text": "Brent crude fell **0.9%** since last evening to $84.5, after a 6% drop last week. India imports most of its oil, so cheaper oil helps."},
+       {"tone": "neutral", "text": "GIFT Nifty (Nifty futures traded overnight): the last reading I could confirm was about **25,950** at 1:40 am, roughly flat with Nifty's close. I couldn't confirm a fresh figure taken after Asia's fall. The US-listed Indian shares were nearly flat."}
+     ]},
+    {"id": "setup", "title": "Bounce or continuation?", "tone": "mixed",
+     "summary": "Monday was flat, not a big move, so my call is that the sideways range continues after a softer open. Confidence is low.",
+     "points": [
+       {"tone": "bad", "text": "Signs of more weakness: global markets are falling this morning, the dollar is at a **1-year high**, and Friday's option data shows traders buying puts (bets on a fall, or insurance) at 25,500–25,800."},
+       {"tone": "good", "text": "Signs of support: one report says FIIs **bought ₹1,742 crore** on Monday and DIIs ₹812 crore. Nifty is above its 20-, 50- and 200-day averages, and oil and the rupee are helping."},
+       {"tone": "neutral", "text": "No sign of panic: India VIX was a normal 14.9 on Friday, and FIIs held 27% of their index-futures bets on a rise. That isn't the extreme under 10% that usually comes before a sharp bounce."},
+       {"tone": "mixed", "text": "What would prove me wrong: a close **below 25,700** (Friday's put-buying zone) would point to a deeper fall, and a close above 26,150 (the recent top, hit twice) would mean a breakout higher."}
+     ]},
+    {"id": "picture", "title": "The big picture", "tone": "mixed",
+     "summary": "The trend is healthy, but the market is stuck in a range and option traders are cautious.",
+     "points": [
+       {"tone": "good", "text": "Trend check (+1): Nifty at 25,922 on Friday was above all three averages: 20-day **25,677**, 50-day 24,233 and 200-day 24,004."},
+       {"tone": "neutral", "text": "Swing pattern: tops at 26,142 and 26,151 are equal, while bottoms rose from 25,105 to 25,457. The dashboard calls this a **range**, not yet an uptrend."},
+       {"tone": "good", "text": "Futures (+1.25): on Friday the futures price rose 0.8% and open contracts rose 1.3%, which the dashboard reads as **new bets on a rise**."},
+       {"tone": "bad", "text": "Options (−1.1): the dashboard's biggest signal against the rise. The busiest strikes saw **put buying**, meaning traders paid for protection against a fall."},
+       {"tone": "good", "text": "Put-call ratio (bets on a fall compared with bets on a rise) climbed from 0.99 to **1.18** in 5 sessions (+1), which the dashboard reads as sellers of puts stepping in below the market. Option prices are middling, at the 58th percentile of the past year."}
+     ]},
+    {"id": "investors", "title": "What big investors are doing", "tone": "good",
+     "summary": "Foreign selling has calmed down this month, and domestic funds keep buying.",
+     "points": [
+       {"tone": "good", "text": "One report says FIIs bought **₹1,742 crore** on Monday. I couldn't confirm it on NSE, and the dashboard's flow feed was blocked."},
+       {"tone": "good", "text": "December so far: FIIs are close to flat (−₹157 crore up to Friday), while DIIs bought **₹25,678 crore**. Domestic money is doing the heavy lifting."},
+       {"tone": "neutral", "text": "The one big FII sale this month (**₹10,230 crore** on 8 Dec) was more than covered by ₹14,879 crore of DII buying the same day."},
+       {"tone": "bad", "text": "In November's second half, NSDL data shows FIIs sold metals (₹4,446 crore) and capital goods (₹2,970 crore), so those sectors may feel global selling first."}
+     ]},
+    {"id": "world", "title": "What the world is telling India", "tone": "mixed",
+     "summary": "The dashboard reads the month as helpful overall (4 helpful signals, 2 harmful), but the US Fed is still a worry.",
+     "points": [
+       {"tone": "good", "text": "Oil: Brent is down **11.8%** in a month. That eases inflation and India's import bill."},
+       {"tone": "good", "text": "The rupee gained 32 paise on Monday to **92.19** per dollar, helped by foreign inflows, even though the dollar index is at a 1-year high."},
+       {"tone": "bad", "text": "The US Fed raised rates to **4.00–4.25%** on 9 Dec and signalled more increases. Higher US rates can pull money away from India."},
+       {"tone": "good", "text": "The US 10-year bond rate fell **0.15 points** this week to 4.85%. Easing US rates usually makes India more attractive to foreign investors."},
+       {"tone": "good", "text": "India's November inflation was 6.17%, below the 6.30% forecast. That eases fears of another big rate hike after the RBI's **0.5% hike** to 6% on 4 Dec. It is still above RBI's 6% upper limit, though."}
+     ]},
+    {"id": "results", "title": "Company results", "tone": "neutral",
+     "summary": "It is a quiet week for results, and the dashboard's results feed couldn't load (NSE blocked it).",
+     "points": [
+       {"tone": "neutral", "text": "The dashboard's calendar shows no Nifty 50 results in the next 45 days. The December-quarter season usually starts in the second week of January."},
+       {"tone": "good", "text": "Oracle's US results matter here: revenue **$22 billion**, up 38%, beat forecasts, and the stock rose after hours. Strong spending on cloud and AI is mildly good for Indian IT."},
+       {"tone": "bad", "text": "But markets are worried about how much AI firms spend (Oracle's spending pushed its free cash flow below zero), and that worry is behind **Asia's chip sell-off** today."}
+     ]},
+    {"id": "ahead", "title": "What could change the picture", "tone": "mixed",
+     "summary": "This week brings several global events, mostly about other countries' central banks.",
+     "points": [
+       {"tone": "mixed", "text": "Tonight, 7 pm IST: US producer prices (PPI). A hotter number would raise fears of more Fed hikes and could hit markets tomorrow."},
+       {"tone": "mixed", "text": "Wed 16 Dec, 7 pm IST: US retail sales, the next check on how strong the US economy is."},
+       {"tone": "mixed", "text": "Thu 17 Dec: the European Central Bank is expected to raise rates (2.65% to **2.90%**). Fri 18 Dec, about 9 am IST: the Bank of Japan, also expected to raise rates."},
+       {"tone": "neutral", "text": "Next RBI decision: 5 Feb 2027. Next India inflation data: 12 Jan. The December monthly expiry should be Tue 29 Dec."}
+     ]}
+  ],
+  "levels": {"ceiling": 26500, "floor": 25500, "note": "These come from Friday's option data, for the series that expires today. A close below 25,500 would mean put sellers gave up their floor, a sign of a deeper fall. A move toward 26,500 would mean the market broke above its recent 26,150 top."},
+  "watch": [
+    {"time": "09:15", "text": "The opening move: a fall of less than about 0.5% would fit the 'soft open, sideways day' call."},
+    {"time": "", "text": "IT and metal shares, which are most exposed to Asia's chip and AI sell-off."},
+    {"time": "15:30", "text": "Weekly expiry close: does Nifty stay above **25,700** and the 20-day average near 25,680?"},
+    {"time": "19:00", "text": "US producer prices (PPI). A hot number means fear of more Fed hikes."},
+    {"time": "", "text": "Tonight's FII/DII figures: do FIIs keep buying after Monday?"}
+  ],
+  "bottom_line": "The dashboard leans mildly positive (score +27, medium agreement), helped by a healthy trend and Friday's futures buying, but option traders were buying protection, and that data is a session old. Overnight news is mostly negative, with Wall Street and Asian tech falling, while cheaper oil, a firm rupee, softer Indian inflation and steady domestic buying act as cushions. My read is a softer open followed by a sideways expiry day, with low confidence. The main risk is that the global tech sell-off deepens and Nifty closes below 25,700, which would point to a bigger fall.",
+  "sources": [
+    {"title": "Kotak Neo: closing bell, 14 Dec 2026", "url": "https://www.kotakneo.com/news/market-news/closing-bell-14-december-2026-benchmarks-finish-flat-at-the-end-of-todays-trade-amid-domestic-and-global-headwinds/"},
+    {"title": "Market wrap 14 Dec: Sensex 84,602, Nifty 25,931", "url": "https://wellstrack.com/news/article/173739/market-wrap-dec-14-sensex-ends-flat-at-84-602-55-nifty50-settles-at-25-931-50-ps"},
+    {"title": "Air News: FIIs buy ₹1,741.99 crore on 14 Dec", "url": "https://www.airnews.in/articles/9d79b981bb-fiis-buy-1-741-99-crore-in-indian-equities-as-psu-banks-drag-sensex-flat"},
+    {"title": "Air News: rupee closes at 92.19", "url": "https://www.airnews.in/articles/5e9ca06914-indian-rupee-jumps-32-paise-to-92-19-against-us-dollar-on-foreign-inflows"},
+    {"title": "Stock Titan: US stocks close lower, 14 Dec", "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-14-2026"},
+    {"title": "Yahoo Finance: US futures climb as Oracle results lift sentiment", "url": "https://finance.yahoo.com/markets/stocks/articles/dow-p-500-nasdaq-futures-025224521.html"},
+    {"title": "Gulf News: Asian stocks track Wall St losses on AI worries", "url": "https://gulfnews.com/business/markets/asian-stocks-track-wall-st-losses-on-persistent-ai-worries-1.500784006"},
+    {"title": "India November CPI at 6.17%", "url": "https://www.sahi.com/news/india-nov-cpi-inflation-rises-to-6-17-vs-6-09-previous"},
+    {"title": "Federal Reserve statement, 9 Dec 2026", "url": "https://federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"},
+    {"title": "Angel One: RBI December 2026 policy review", "url": "https://www.angelone.in/news/research/rbi-monetary-policy-review-report-december-2026-repo-rate-hiked-by-50-bps-to-6-growth-and-inflation-projections"},
+    {"title": "5paisa: GIFT Nifty", "url": "https://www.5paisa.com/share-market-today/gift-nifty"}
+  ]
+}
