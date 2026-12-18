@@ -1,0 +1,250 @@
+{
+ "version": 2,
+ "date": "2026-12-18",
+ "generated": "08:55 IST",
+ "headline": "A big overnight rally in US tech stocks points to a higher open, with GIFT Nifty about 95 points above Nifty's close. But option sellers are betting Nifty stays below 25,700–26,000, and oil is rising again.",
+ "mood": {
+  "label": "Mixed",
+  "tone": "mixed",
+  "confidence": "Low",
+  "why": "The night's news is good, but the dashboard's own checks lean negative (bias score −25) and only 2 of 4 agree. Overnight data as of 08:46 IST."
+ },
+ "key_points": [
+  {
+   "tone": "good",
+   "text": "US stocks had a huge day: the S&P 500 rose **3.2%** and the Nasdaq 4.1%, led by chip makers like Nvidia. Asian markets are up this morning too."
+  },
+  {
+   "tone": "good",
+   "text": "GIFT Nifty (the overnight pointer for India's open) was near **25,756** at 8:13 am, about 95 points above Nifty's 25,660 close."
+  },
+  {
+   "tone": "bad",
+   "text": "Brent crude is up again at **$89.5**, after tanker attacks near the Strait of Hormuz. India buys most of its oil, so this hurts."
+  },
+  {
+   "tone": "mixed",
+   "text": "My call: a bounce at the open is more likely, but the dashboard reads **bearish (−25)** and sellers wait near 25,700–25,800, so I'm only moderately sure it lasts."
+  }
+ ],
+ "sections": [
+  {
+   "id": "overnight",
+   "title": "What changed overnight",
+   "tone": "good",
+   "summary": "Better news than yesterday for the open, mostly from the US, with oil the main spoiler.",
+   "points": [
+    {
+     "tone": "good",
+     "text": "S&P 500 closed **+3.2%** and Nasdaq +4.1%, one of the best days of 2026, as chip stocks rebounded after a long tech sell-off."
+    },
+    {
+     "tone": "good",
+     "text": "Asia is green: Nikkei **+1.0%**, Taiwan +1.1%, Hang Seng +1.0%. US futures are slightly lower (S&P −0.5%), giving back a little."
+    },
+    {
+     "tone": "bad",
+     "text": "Brent is near **$89.5**, up roughly 2% since India closed, on tanker attacks and a drop in US oil stocks. US 10-year bond rate is high at 4.98%."
+    },
+    {
+     "tone": "neutral",
+     "text": "Indian shares listed in the US barely moved overnight: Infosys **+0.3%**, Wipro +1.0%, HDFC Bank +0.8%, ICICI Bank +1.8%. The rupee is at 92.29 per dollar, slightly weaker."
+    }
+   ]
+  },
+  {
+   "id": "setup",
+   "title": "Bounce or continuation?",
+   "tone": "mixed",
+   "summary": "A bounce is more likely today, but my confidence is medium-low because sellers are close above.",
+   "points": [
+    {
+     "tone": "good",
+     "text": "For a bounce: Nifty fell **0.9%** on Wednesday and then held steady on Thursday instead of falling further. The overnight news is clearly better."
+    },
+    {
+     "tone": "good",
+     "text": "FIIs (foreign funds) bought shares for a **4th day** (₹1,473 crore), and domestic funds bought ₹1,350 crore. Bets on a fall vs a rise for this week's expiry are also low (0.69), which often comes before a bounce."
+    },
+    {
+     "tone": "bad",
+     "text": "Against it: traders sold many calls at **25,600–25,700** yesterday, which means they expect Nifty to stay under those levels. Professional traders also added bets on a fall."
+    },
+    {
+     "tone": "mixed",
+     "text": "I'm wrong if Nifty opens higher but slips back under **25,600**, or if oil jumps above $90. That would say the fall is not done."
+    }
+   ]
+  },
+  {
+   "id": "picture",
+   "title": "The big picture",
+   "tone": "mixed",
+   "summary": "Nifty is stuck in a sideways range, a bit below its short-term average.",
+   "points": [
+    {
+     "tone": "bad",
+     "text": "Nifty (25,660) is below its 20-day average of **25,783**, so the short-term trend is soft."
+    },
+    {
+     "tone": "good",
+     "text": "It is still well above its 50-day (24,489) and 200-day (**24,009**) averages, so the bigger trend is up."
+    },
+    {
+     "tone": "neutral",
+     "text": "India VIX (the fear gauge) is **14.2**, middle of its one-year range and flat. The market isn't scared."
+    }
+   ]
+  },
+  {
+   "id": "investors",
+   "title": "What big investors are doing",
+   "tone": "mixed",
+   "summary": "Foreign funds are buying shares in cash, but still hold mostly bets on a fall in futures.",
+   "points": [
+    {
+     "tone": "good",
+     "text": "FIIs have bought **₹6,110 crore** so far in December; domestic funds ₹24,939 crore. Both are supporting the market."
+    },
+    {
+     "tone": "bad",
+     "text": "In index futures, only **23.7%** of FII positions are bets on a rise, slipping a little each day this week."
+    },
+    {
+     "tone": "bad",
+     "text": "Professional traders cut their rise bets by **3 points** to 34.6% in one day, while small traders are 71% bullish. Crowds on one side can be a warning."
+    }
+   ]
+  },
+  {
+   "id": "world",
+   "title": "What the world is telling India",
+   "tone": "mixed",
+   "summary": "Strong stock markets abroad, but high oil and high US rates still hang over India.",
+   "points": [
+    {
+     "tone": "bad",
+     "text": "The US Fed raised rates on Dec 9 to **4.00–4.25%**, and its own forecasts show two more rises in 2027. Higher US rates can pull money out of India."
+    },
+    {
+     "tone": "bad",
+     "text": "Oil is down 4% over a month but has jumped since Tuesday on Gulf tanker attacks. **Supply fear** is back."
+    },
+    {
+     "tone": "mixed",
+     "text": "Bank of Japan decides on rates around **9:00 am** today. A rise to 1.5% is widely expected; I couldn't confirm the result yet."
+    }
+   ]
+  },
+  {
+   "id": "results",
+   "title": "Company results",
+   "tone": "neutral",
+   "summary": "No Nifty 50 company reported this week, so results won't move the index.",
+   "points": [
+    {
+     "tone": "neutral",
+     "text": "All 20 results filed in the last 7 days are smaller companies; **none** are in the Nifty 50."
+    },
+    {
+     "tone": "good",
+     "text": "Shyam Metalics: revenue up 34% and profit up **96%** vs last year, a strong quarter."
+    },
+    {
+     "tone": "bad",
+     "text": "IT stocks fell for a **6th session** in a row on Thursday (Nifty IT −2%). Watch if the US tech rally helps them today."
+    }
+   ]
+  },
+  {
+   "id": "ahead",
+   "title": "What could change the picture",
+   "tone": "mixed",
+   "summary": "A short, holiday-hit fortnight with two expiries; oil and US rates are the big swing factors.",
+   "points": [
+    {
+     "tone": "mixed",
+     "text": "Weekly expiry on **Tuesday, Dec 22**: option sellers fight hardest near 25,500 and 26,000 into that day."
+    },
+    {
+     "tone": "mixed",
+     "text": "Monthly expiry **Dec 29** and India factory output (IIP) on Dec 28 can make the week jumpy."
+    },
+    {
+     "tone": "bad",
+     "text": "If oil keeps rising toward **$95–100**, as one bank forecasts, the case for a bounce weakens."
+    }
+   ]
+  }
+ ],
+ "levels": {
+  "ceiling": 26000,
+  "floor": 25500,
+  "note": "A close above 26,000 would mean call sellers gave up and a rally may run; a close below 25,500 would break the floor and open more downside."
+ },
+ "watch": [
+  {
+   "time": "09:00",
+   "text": "Bank of Japan rate decision. A bigger-than-expected rise could shake Asian markets."
+  },
+  {
+   "time": "09:15",
+   "text": "India open: does Nifty hold above 25,700 after the expected gap up?"
+  },
+  {
+   "time": "",
+   "text": "Brent crude around $90 and any new Gulf tanker news."
+  },
+  {
+   "time": "",
+   "text": "IT stocks: do they finally bounce with the US tech rally?"
+  }
+ ],
+ "bottom_line": "The night brought good news: a strong US rally, a green Asia and GIFT Nifty about 95 points higher, so a higher open looks likely. But the dashboard leans bearish (−25) with low agreement, because traders are selling calls just above the price and foreign funds mostly hold bets on a fall in futures. My read is a bounce that may struggle near 25,700–25,800. The main risk is oil: more Gulf tanker attacks pushing Brent past $90.",
+ "sources": [
+  {
+   "title": "Yahoo Finance: Nasdaq soars 4% as Nvidia leads tech rally (Dec 17)",
+   "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-17-dow-sp-500-nasdaq-lutnick-hearing-micron-earnings-on-deck-091548221.html"
+  },
+  {
+   "title": "WTOP/AP: How major US stock indexes fared 12/17/2026",
+   "url": "https://wtop.com/national/2026/12/how-major-us-stock-indexes-fared-thursday-12-17-2026/"
+  },
+  {
+   "title": "Zee Business: 9 factors that could drive D-Street today (GIFT Nifty 25,756 at 8:13 am)",
+   "url": "https://www.zeebiz.com/market-news/news-sensex-nifty-to-start-higher-9-factors-that-could-drive-d-street-today-407277"
+  },
+  {
+   "title": "DSIJ pre-market: GIFT Nifty signals gap-up start; BoJ in focus",
+   "url": "https://insights.dsij.in/dsijarticledetail/pre-market-update-gift-nifty-signals-100-point-gap-up-start-wall-street-tech-rally-and-boj-decision-in-focus-61062"
+  },
+  {
+   "title": "Business Today: Closing bell Dec 17, Nifty ends at 25,660",
+   "url": "https://www.businesstoday.in/markets/stocks/story/closing-bell-sensex-rises-49-points-nifty-ends-at-25660-it-shares-top-losers-574074-2026-12-17"
+  },
+  {
+   "title": "Yahoo Finance UK: Oil climbs as tanker attacks fuel supply fears",
+   "url": "https://uk.finance.yahoo.com/news/oil-prices-climb-second-day-102702942.html"
+  },
+  {
+   "title": "Federal Reserve press release, Dec 9 2026",
+   "url": "https://federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
+  },
+  {
+   "title": "Greenleaf Trust: FOMC update, two hikes signalled for 2027",
+   "url": "https://greenleaftrust.com/news/fomc-update-unanimous-raise-two-hikes-signaled-for-2027/"
+  },
+  {
+   "title": "Business Upturn: Bank of Japan plans December hike to 1.5%",
+   "url": "https://businessupturn.com/usa/money/bank-of-japan-plans-december-rate-hike-to-1-5-as-weak-yen-raises-pressure-on-policymakers/"
+  },
+  {
+   "title": "CNBC Asia markets",
+   "url": "https://www.cnbc.com/markets/asia-markets/"
+  },
+  {
+   "title": "Nifty Positioning Desk data (NSE, CNBC, NSDL feeds), built 18 Dec 08:46 IST",
+   "url": "https://github.com/prathamgupta0051-arch/nifty-desk"
+  }
+ ]
+}
