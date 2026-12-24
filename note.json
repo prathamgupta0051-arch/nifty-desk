@@ -1,266 +1,97 @@
 {
- "version": 2,
- "date": "2026-12-23",
- "generated": "08:50 IST",
- "headline": "Nifty fell for a second day to 25,465, and the night brought mixed news: US chip stocks slid, but oil eased and Hong Kong is up. The dashboard leans down with low conviction, so a weak-to-flat day looks more likely than a crash or a big bounce.",
- "mood": {
-  "label": "Negative",
-  "tone": "bad",
-  "confidence": "Low",
-  "why": "The dashboard's bias is about −36 (bearish), but only 2 of its 4 direction checks agree, which means low conviction. Market data as of 08:46 IST today; overnight data as of 08:46 IST."
- },
- "key_points": [
-  {
-   "tone": "bad",
-   "text": "Overnight, US stocks fell: Nasdaq **−1.1%** after Congress passed a bill to block powerful AI chip sales to China. US futures are down a little more this morning (−0.3% to −0.6%)."
-  },
-  {
-   "tone": "mixed",
-   "text": "My call: a **slow drift lower or a flat day** is a bit more likely than a strong bounce. Selling is not extreme enough for a sharp rebound, but there's no big new bad news for India either. Confidence is low."
-  },
-  {
-   "tone": "bad",
-   "text": "Foreign investors (FIIs) sold ₹2,534 crore of shares yesterday and added **new bets on a fall** in Nifty futures. Indian funds (DIIs) bought ₹3,331 crore, more than covering the selling."
-  },
-  {
-   "tone": "mixed",
-   "text": "Tonight at 7 pm IST, US inflation data (core PCE) comes out. Markets are shut on Friday for Christmas, so a surprise tonight could hit Thursday's open."
-  }
- ],
- "sections": [
-  {
-   "id": "overnight",
-   "title": "What changed overnight",
-   "tone": "mixed",
-   "summary": "Slightly negative for the open: US tech fell, Asia is split and oil eased, so the night mildly extends yesterday's soft mood.",
-   "points": [
-    {
-     "tone": "neutral",
-     "text": "GIFT Nifty (the overnight Nifty trade): I couldn't confirm a reliable figure for this morning; last evening's quotes ranged from **25,430 to 25,527**."
-    },
-    {
-     "tone": "bad",
-     "text": "Nasdaq fell **1.1%** and the S&P 500 0.4% after Congress passed limits on AI chip sales to China (not yet law). US futures are down another 0.3–0.6%."
-    },
-    {
-     "tone": "mixed",
-     "text": "Asia is split: Hong Kong **+2.4%**, Korea +0.6%, but Japan −1.1% and chip-heavy Taiwan −2.9%. Reuters says Asia steadied after President Trump cast doubt on the sweeping chip curbs."
-    },
-    {
-     "tone": "good",
-     "text": "Brent crude is down **0.6%** overnight to $93.3, which helps India. But it's still up about 12% in a week on Gulf shipping attacks."
-    },
-    {
-     "tone": "bad",
-     "text": "US-listed Indian shares fell: HDFC Bank **−1.0%**, India ETF −0.7%, Infosys −0.2%. The rupee is weak at ₹92.68 per dollar."
-    }
-   ]
-  },
-  {
-   "id": "setup",
-   "title": "Bounce or continuation?",
-   "tone": "mixed",
-   "summary": "Slightly more likely: a weak or flat session rather than a bounce, with low confidence.",
-   "points": [
-    {
-     "tone": "good",
-     "text": "For a bounce: Indian funds bought more than FIIs sold, and FIIs' ₹2,534 crore sale was **below** their usual daily size (about ₹3,800 crore). Monday's ₹9,430 crore sale came on the day of a ₹10,682 crore Adani Enterprises block deal, so it was partly a one-off."
-    },
-    {
-     "tone": "good",
-     "text": "Also for a bounce: Nifty sits near its last swing low (25,457), and the put-call ratio (bets on a fall compared with bets on a rise) is **0.85**, not far from the 0.7 level where fear often peaks."
-    },
-    {
-     "tone": "bad",
-     "text": "For continuation: FIIs added about **4,600** contracts of bets on a fall in index futures. There's also no panic to clear: India VIX (the fear gauge) is calm at 13.3, and FIIs are 23% long, far from the under-10% zone where rushed buying-back happened before."
-    },
-    {
-     "tone": "mixed",
-     "text": "What would prove me wrong: Nifty climbing back above **25,500** and holding there, or FIIs' long share jumping 3+ points in today's data."
-    }
-   ]
-  },
-  {
-   "id": "picture",
-   "title": "The big picture",
-   "tone": "mixed",
-   "summary": "The trend is stuck in a range, and the latest moves tilt it down.",
-   "points": [
-    {
-     "tone": "mixed",
-     "text": "Price trend (score +0.33): Nifty is below its 20-day average (**25,787**) but above its 50-day and 200-day averages, with a sideways swing pattern. Neutral."
-    },
-    {
-     "tone": "bad",
-     "text": "Futures (score −1.25): price fell 0.4% while open positions rose **1.6%**, which the dashboard reads as new bets on a fall."
-    },
-    {
-     "tone": "bad",
-     "text": "Options (score −1.95): the main new activity was call selling at **25,900**, building a ceiling, and Nifty closed below the 25,500 put pile. This rests mostly on one strike, so treat it with care."
-    },
-    {
-     "tone": "neutral",
-     "text": "Put-call ratio (score 0): 0.85, down from 0.98 five sessions ago but **not stretched**. Volatility is mid-range (38th percentile) and falling."
-    }
-   ]
-  },
-  {
-   "id": "investors",
-   "title": "What big investors are doing",
-   "tone": "mixed",
-   "summary": "Foreign investors are selling and betting on a fall, while Indian funds keep buying more than enough to cover them.",
-   "points": [
-    {
-     "tone": "bad",
-     "text": "FIIs sold ₹2,534 crore in cash yesterday, their second straight selling day. Month to date they are only **−₹1,728 crore**, so this is not a big exodus."
-    },
-    {
-     "tone": "good",
-     "text": "DIIs bought ₹3,331 crore yesterday and **₹35,774 crore** this month. Steady local buying has been the main cushion under the market."
-    },
-    {
-     "tone": "bad",
-     "text": "In index futures FIIs are only **23% long** (about 46,000 bets on a rise vs 1.5 lakh on a fall), and they bought more put options, which act as insurance against a fall."
-    }
-   ]
-  },
-  {
-   "id": "world",
-   "title": "What the world is telling India",
-   "tone": "bad",
-   "summary": "The world backdrop is mixed to negative, mainly because US interest rates are rising.",
-   "points": [
-    {
-     "tone": "bad",
-     "text": "The US 10-year bond rate is **5.03%**, up 0.19 points in a week. Safer, higher US returns pull foreign money away from India."
-    },
-    {
-     "tone": "bad",
-     "text": "The Fed raised rates in September and December, and short-term US bills (4.65%) show markets expect **another hike**."
-    },
-    {
-     "tone": "bad",
-     "text": "The dollar index (106.2) is near its **highest of the year**, up 2.1% in a month, which keeps the rupee weak."
-    }
-   ]
-  },
-  {
-   "id": "results",
-   "title": "Company results",
-   "tone": "neutral",
-   "summary": "It's a quiet week for results, with no Nifty 50 company reporting, so results won't move the index today.",
-   "points": [
-    {
-     "tone": "neutral",
-     "text": "19 companies filed results in the past 7 days, **none from the Nifty 50**. The main results season (October–December quarter) starts in January."
-    },
-    {
-     "tone": "neutral",
-     "text": "Orkla India: sales up 19% and profit up **19%** vs last year, which counts as in line on the dashboard's rule."
-    },
-    {
-     "tone": "bad",
-     "text": "Not results, but it matters: Adani Enterprises fell 5% on Monday after a **3.5% stake** changed hands at a discount in a block deal."
-    }
-   ]
-  },
-  {
-   "id": "ahead",
-   "title": "What could change the picture",
-   "tone": "mixed",
-   "summary": "US inflation data tonight and the Christmas break are the big near-term risks, then the monthly expiry on 29 December.",
-   "points": [
-    {
-     "tone": "mixed",
-     "text": "Tonight 7 pm IST: US core PCE inflation, forecast **0.2%** vs 0.3% last time. Hotter would push US rates up (bad for India); softer would help."
-    },
-    {
-     "tone": "mixed",
-     "text": "Friday 25 December: markets shut for Christmas, so global moves on Thursday night and Friday all land on Monday's open."
-    },
-    {
-     "tone": "neutral",
-     "text": "Monday 28 December: India factory output (IIP). Tuesday **29 December**: monthly Nifty expiry, when big positions close and swings are common."
-    },
-    {
-     "tone": "neutral",
-     "text": "Later: India CPI (12 Jan), Fed decision (28 Jan, overnight IST), RBI policy (5 Feb)."
-    }
-   ]
-  }
- ],
- "levels": {
-  "ceiling": 26000,
-  "floor": 25500,
-  "note": "The biggest pile of call sellers is at 26,000; the biggest put pile, 25,500, is already above the price, so put sellers are under pressure and the next big put pile is 25,000. A close back above 25,500 would ease the pressure; a slide toward 25,000 would confirm the down move."
- },
- "watch": [
-  {
-   "time": "09:15",
-   "text": "The open: does Nifty hold yesterday's low area near 25,450, or slip further?"
-  },
-  {
-   "time": "",
-   "text": "US news on whether the chip export bill becomes law; it drives tech moods worldwide."
-  },
-  {
-   "time": "",
-   "text": "Brent crude and the rupee (₹92.68 per dollar): rising oil or a weaker rupee would add pressure."
-  },
-  {
-   "time": "19:00",
-   "text": "US core PCE inflation and final GDP. A hot number means higher US rates, which is bad for FII flows."
-  },
-  {
-   "time": "",
-   "text": "NSE's FII/DII figures for today: watch if FIIs keep adding bets on a fall."
-  }
- ],
- "bottom_line": "The dashboard leans bearish (bias about −36) because FIIs are adding bets on a fall and option sellers built a ceiling at 25,900, but only 2 of 4 checks agree, so conviction is low. Overnight news was mildly negative: US chip stocks fell, though oil eased and parts of Asia are up. My read is a weak-to-flat day near 25,400–25,500, not a sharp bounce or crash, since Indian funds keep absorbing foreign selling. The main risk to this read is tonight's US inflation data ahead of a long weekend.",
- "sources": [
-  {
-   "title": "Motley Fool: US stocks Dec 22, AI chip curbs bill",
-   "url": "https://www.fool.com/coverage/stock-market-today/2026/12/22/stock-market-today-dec-22-ai-stocks-tumble-as-congress-passes-sweeping-china-chip-restrictions/"
-  },
-  {
-   "title": "CEO Economy: S&P 500 close Dec 22",
-   "url": "https://ceoeconomy.com/article/nyse-market-close-2026-12-22"
-  },
-  {
-   "title": "Reuters via Investing.com: Asia stocks edge higher as Trump doubts chip curbs",
-   "url": "https://investing.com/news/economy-news/asia-stocks-edge-higher-as-trump-casts-doubts-on-sweeping-chip-curbs-5101875"
-  },
-  {
-   "title": "TradingView: Asia midday moves",
-   "url": "https://www.tradingview.com/news/binance_news:fde4b42a0094b:0-asia-midday-moves-kospi-and-taiex-slide-on-us-chip-export-bill-hong-kong-edges-up/"
-  },
-  {
-   "title": "Trading Economics: Brent crude and Gulf tensions",
-   "url": "https://tradingeconomics.com/commodity/brent-crude-oil"
-  },
-  {
-   "title": "Trendlyne: Adani Enterprises ₹10,682 crore block deal",
-   "url": "https://trendlyne.com/posts/5990351/market-trades-lower-adani-ent-sees-3-5-stake-change-hands-in-rs-10682-crore-block-deal"
-  },
-  {
-   "title": "Upstox: Dec 21 market gainers and losers",
-   "url": "https://upstox.com/news/market-news/stocks/top-gainers-and-losers-dec-21-ael-shares-tumble-5-dr-reddy-s-cipla-fall-4-titan-rises-2/article-205394/"
-  },
-  {
-   "title": "Kotak Neo: proposed 49% foreign limit for PSU banks",
-   "url": "https://www.kotakneo.com/news/sectors/psu-bank-reforms-proposed-49-percent-foreign-investment-limit-could-open-india-state-owned-lenders-to-more-global-capital"
-  },
-  {
-   "title": "Wolf Street: US yields and Fed hikes",
-   "url": "https://wolfstreet.com/2026/12/19/treasury-1-year-yield-hits-4-74-highest-since-2024-yield-curve-could-re-invert-as-short-term-treasury-yields-surge/"
-  },
-  {
-   "title": "Quantsapp: FII/DII data Dec 22",
-   "url": "https://www.quantsapp.com/fii-dii"
-  },
-  {
-   "title": "Nifty Positioning Desk data (NSE, NSDL, CNBC feeds)",
-   "url": "https://github.com/prathamgupta0051-arch/nifty-desk"
-  }
- ]
+  "version": 2,
+  "date": "2026-12-24",
+  "generated": "09:05 IST",
+  "headline": "The night brought mostly good news from abroad, but GIFT Nifty still points to a slightly lower open, about 20–30 points down. With a holiday tomorrow and big option bets stacked at 25,500, today looks like a quiet, sideways day.",
+  "mood": {"label": "Neutral", "tone": "neutral", "confidence": "Low",
+           "why": "The dashboard's bias score is +7 out of ±100 (neutral), and only 2 of its 4 direction checks agree, so there is no clear push either way. Data built 08:46 IST; overnight prices as of 08:46 IST."},
+  "key_points": [
+    {"tone": "good", "text": "Overnight: US stocks rose (S&P 500 **+0.8%**, Nasdaq +1.1%), most of Asia is up this morning, and the US and China extended their trade truce by six months."},
+    {"tone": "mixed", "text": "Even so, GIFT Nifty (the overnight pointer for India's open) was around **25,463–25,469**, about 20–30 points below its own previous close, so the good news abroad is not showing up in India's pointer."},
+    {"tone": "neutral", "text": "My call: a **sideways day** is more likely than a strong bounce or a fresh fall. Yesterday's move was small (+0.24%), nothing is stretched, and a holiday tomorrow usually keeps traders cautious. Confidence is low."},
+    {"tone": "bad", "text": "Option sellers added a lot of bets that Nifty will stay below **25,500**, right where it is now, which makes it hard for the price to climb fast."},
+    {"tone": "bad", "text": "US inflation came in hotter than expected, the US 10-year bond pays about **5.02%**, and markets expect another US rate hike. Higher US rates tend to pull foreign money away from India."}
+  ],
+  "sections": [
+    {"id": "overnight", "title": "What changed overnight", "tone": "mixed",
+     "summary": "The world had a good night, but India's own overnight pointer is slightly negative, so the overnight news only weakly supports yesterday's small rise.",
+     "points": [
+       {"tone": "mixed", "text": "GIFT Nifty was near **25,463**, down about 30 points (Business Standard), or 25,469, down 19 (another tracker around 07:41 IST). That points to a flat-to-slightly-lower start near 25,500."},
+       {"tone": "good", "text": "US stocks closed higher on Wednesday: S&P 500 +0.8%, Nasdaq **+1.1%**, led by a rebound in chip stocks. US futures this morning are flat (S&P +0.08%, Nasdaq −0.04%)."},
+       {"tone": "good", "text": "Asia is mostly up: Taiwan **+2.2%**, Korea +0.7%, Japan +0.5%, China +0.2%. The main reason is the six-month US–China trade truce extension announced by the US Treasury."},
+       {"tone": "good", "text": "Brent crude slipped **0.5%** to $90.18 after a bigger drop yesterday, when the US President said there was no immediate plan to strike Iran. Cheaper oil is good for India, which buys most of its oil abroad."},
+       {"tone": "bad", "text": "Indian shares listed in the US were weak: Infosys **−1.2%**, Wipro −1.4%, HDFC Bank −0.1%. IT was already the worst sector in India yesterday, so IT stocks may stay under pressure today."},
+       {"tone": "neutral", "text": "The dollar eased 0.1% and the rupee firmed slightly to about 92.75 per dollar. Gold rose 0.8%. US bond rates barely moved overnight."}
+     ]},
+    {"id": "setup", "title": "Bounce or continuation?", "tone": "neutral",
+     "summary": "Yesterday's small rise was not big enough to set up either a strong follow-through or a sharp reversal; my call is a sideways day, low confidence.",
+     "points": [
+       {"tone": "good", "text": "For more upside: futures traders added fresh buying bets (open futures contracts rose **3.7%** while the price rose), and the foreign investors' share of bets on a rise ticked up from 23.4% to 25.6%."},
+       {"tone": "good", "text": "Also for upside: fear is low. India VIX (the market's fear gauge) fell to **13.07**, and global markets are calm (US VIX down 9.6% to 15.7)."},
+       {"tone": "bad", "text": "Against it: GIFT Nifty is slightly negative, Nifty is still below its 20-day average (**25,773**), and option sellers piled up bets on a ceiling at 25,500 and 25,900."},
+       {"tone": "neutral", "text": "None of the classic 'snap-back' signs are present: the put-call ratio (bets on a fall vs bets on a rise) is a middling 0.89, foreign selling yesterday was nil, and foreign investors are not heavily bet on a fall."},
+       {"tone": "mixed", "text": "What would prove me wrong: a close above **25,600** with call sellers backing off would mean the rise is real; a close below the recent swing low near 25,457 would mean the fall is resuming."}
+     ]},
+    {"id": "picture", "title": "The big picture", "tone": "neutral",
+     "summary": "Nifty is stuck in a range: below its short-term average but well above its long-term ones.",
+     "points": [
+       {"tone": "neutral", "text": "The data shows Nifty at **25,526**, below the 20-day average (25,773) but above the 50-day (24,740) and 200-day (24,015). The dashboard calls this a range, not a trend (price check score +0.33)."},
+       {"tone": "good", "text": "Futures check: price up with more open contracts reads as fresh buying (score **+1.25**, the strongest positive signal on the dashboard)."},
+       {"tone": "bad", "text": "Option-chain check: weighted for who actually traded, flows lean against the market (score **−1.0**). The biggest move was new call selling at 25,500, while traders bought puts at 25,000–25,200 as protection."},
+       {"tone": "neutral", "text": "Put-call ratio check: steady at 0.89 (0.79 five sessions ago), so sentiment is not stretched either way (score 0). Overall bias +7 = **neutral**."},
+       {"tone": "neutral", "text": "Option prices are middling: India VIX is at the **34th percentile** of the past year and falling, so options are neither cheap nor expensive."}
+     ]},
+    {"id": "investors", "title": "What big investors are doing", "tone": "mixed",
+     "summary": "Foreign investors paused their selling yesterday, while Indian funds keep buying through the month.",
+     "points": [
+       {"tone": "neutral", "text": "Foreign investors (FIIs) were flat in cash shares yesterday: net **+₹14 crore**, after selling ₹2,534 crore on Tuesday and a large ₹9,430 crore on Monday."},
+       {"tone": "good", "text": "Domestic funds (DIIs) bought ₹161 crore yesterday and **₹35,934 crore** so far in December, far more than the ₹1,713 crore foreign investors sold this month. Indian money is holding the market up."},
+       {"tone": "mixed", "text": "In index futures, foreign investors are still mostly bet on a fall: only **25.6%** of their positions are bets on a rise. That rose 2.2 points yesterday, a small step, not a sign of rushed buying-back."},
+       {"tone": "good", "text": "By sector (NSDL, November), foreign investors bought **₹83,318 crore** of financial stocks in the month and sold capital goods and metals. Banks are where foreign money is going."}
+     ]},
+    {"id": "world", "title": "What the world is telling India", "tone": "bad",
+     "summary": "Global stocks are calm and oil is lower, but high US interest rates and a strong dollar keep pressure on foreign money in India.",
+     "points": [
+       {"tone": "bad", "text": "US inflation (PCE, the Fed's favourite measure) was **3.8%** in the latest report, above the 3.7% forecast. Markets now see a January US rate hike as very likely."},
+       {"tone": "bad", "text": "The dashboard flags that 6-month US Treasury bills pay **4.66%**, 0.52 points above the Fed's rate, which signals the market expects a hike. The Fed already raised rates twice this year."},
+       {"tone": "bad", "text": "The dollar index (106.2) is in the **98th percentile** of the past year and up 2.1% in a month. A strong dollar usually pulls money out of countries like India."},
+       {"tone": "good", "text": "Brent crude at $90 is 13.6% lower than three months ago. Oil risk from the Iran situation has eased for now, though tanker attacks continue, so this could flip quickly."},
+       {"tone": "neutral", "text": "The dashboard's macro reading is **Headwinds** (2 negatives, 0 positives), mainly the dollar and the Fed."}
+     ]},
+    {"id": "results", "title": "Company results", "tone": "neutral",
+     "summary": "Results season is quiet; no Nifty 50 company reported this week.",
+     "points": [
+       {"tone": "neutral", "text": "The data shows **22** filings in the last 7 days, all small companies, mostly for the September quarter. None of them is big enough to move Nifty."},
+       {"tone": "neutral", "text": "No big company results are due before the holiday. The next notable name on the calendar is Oravel Stays (OYO) on **7 January**."},
+       {"tone": "mixed", "text": "For IT, the bigger driver right now is the US: chip-export worries and Infosys's 1.2% drop overnight matter more than any result."}
+     ]},
+    {"id": "ahead", "title": "What could change the picture", "tone": "mixed",
+     "summary": "A long weekend and the monthly expiry next Tuesday are the key near-term events.",
+     "points": [
+       {"tone": "mixed", "text": "Indian markets are **closed tomorrow** (Christmas). Anything that happens abroad on Friday will hit the open on Monday all at once, so traders often reduce bets today."},
+       {"tone": "mixed", "text": "Monthly Nifty expiry is on **Tuesday 29 December**. The heavy bets at 25,500 and 26,000 can make the index swing as they are closed or moved."},
+       {"tone": "neutral", "text": "India's factory output data (IIP) comes on 28 December at 16:00, and India's inflation on **12 January**."},
+       {"tone": "bad", "text": "The next US Fed decision is on **28 January** (late night India time). A hike is widely expected; a bigger-than-expected signal would hurt foreign flows."},
+       {"tone": "mixed", "text": "Watch oil and Iran news: a fresh flare-up could push crude back towards $100, which would hurt India."}
+     ]}
+  ],
+  "levels": {"ceiling": 26000, "floor": 25500, "note": "Nifty sits just 26 points above the 25,500 floor; a close below it would mean put sellers there are losing, while a move towards 26,000 would need call sellers at 25,500–25,900 to give up first."},
+  "watch": [
+    {"time": "09:15", "text": "The open: does Nifty start near GIFT Nifty's ~25,465 or hold above 25,500?"},
+    {"time": "", "text": "The 25,500 level all day: it is both the biggest call and put strike, a tug of war."},
+    {"time": "", "text": "IT stocks after Infosys and Wipro fell in the US overnight."},
+    {"time": "15:30", "text": "The close before the Christmas holiday: a weak close would show traders do not want to hold bets over the long weekend."}
+  ],
+  "bottom_line": "The dashboard reads neutral (+7) with low agreement: fresh futures buying points up, but option sellers are capping the market at 25,500 and above. The night brought good news abroad (US and Asia up, oil lower, trade truce), but India's own overnight pointer is slightly negative and US rate worries persist. My read is a flat, range-bound session between about 25,450 and 25,600, with low confidence. The main risk is a break of the 25,500 floor as traders lighten up before the holiday.",
+  "sources": [
+    {"title": "Business Standard live blog, 24 Dec 2026: GIFT Nifty and Asia", "url": "https://business-standard.com/amp/markets/news/stock-market-live-december-24-nse-bse-sensex-today-nifty50-gift-nifty-carlsberg-india-ipo-listing-today-126122400079_1.html"},
+    {"title": "GIFT Nifty live tracker", "url": "https://giftcitynifty.com/"},
+    {"title": "Business Standard: Sensex and Nifty close, 23 Dec 2026", "url": "https://www.business-standard.com/amp/markets/news/stock-market-live-december-23-nse-bse-sensex-today-nifty50-gift-nifty-sagar-defence-engineering-ipo-today-126122300081_1.html"},
+    {"title": "ABC News: How major US stock indexes fared, 23 Dec 2026", "url": "https://abcnews.com/Business/wireStory/major-us-stock-indexes-fared-wednesday-12232026-139154854"},
+    {"title": "Japan Times: US and China extend trade truce by six months", "url": "https://www.japantimes.co.jp/business/2026/12/24/us-china-trade-truce-six-months/"},
+    {"title": "Swissinfo/Bloomberg: Asian stocks advance on tech rebound, trade truce", "url": "https://www.swissinfo.ch/eng/asian-stocks-advance-on-tech-rebound,-trade-truce:-markets-wrap/92591270"},
+    {"title": "EnergyNow: Oil falls as Trump eases Iran attack concerns", "url": "https://energynow.com/2026/12/oil-prices-fall-more-than-2-as-trump-eases-iran-attack-concerns-and-u-s-crude-inventories-rise/"},
+    {"title": "Quartz: Treasury yields edge up as PCE inflation runs hotter", "url": "https://qz.com/treasury-yields-pce-inflation-hotter-expected-122326"},
+    {"title": "Nifty Positioning Desk data (NSE, NSDL, CNBC feeds)", "url": "https://github.com/prathamgupta0051-arch/nifty-desk"}
+  ]
 }
