@@ -1,0 +1,274 @@
+{
+ "version": 2,
+ "date": "2026-12-25",
+ "generated": "08:55 IST",
+ "headline": "Markets are shut today for Christmas. For Monday, the night brought mildly better news (US stocks up 0.7%, oil flat), but Nifty broke its recent floor and foreign funds added bets on a fall, so any bounce may stall below 25,500.",
+ "mood": {
+  "label": "Mixed",
+  "tone": "mixed",
+  "confidence": "Low",
+  "why": "Dashboard bias is +5 of ±100 (neutral); the four checks split and two are near zero. Overnight data as of 08:46 IST."
+ },
+ "key_points": [
+  {
+   "tone": "neutral",
+   "text": "**No trading today** (Christmas). This note is for Monday 28 Dec, the day before monthly expiry."
+  },
+  {
+   "tone": "bad",
+   "text": "Thursday: Nifty fell **0.96% to 25,280**, a one-month low, on fears of a US rate hike and selling in TCS, Infosys, HUL and Bharti."
+  },
+  {
+   "tone": "good",
+   "text": "Overnight the S&P 500 rose **0.7%** on the extended US–China trade truce, and oil did not rise."
+  },
+  {
+   "tone": "mixed",
+   "text": "My call: a **small bounce or flat start** is slightly more likely than another sharp fall. Low confidence; a close below 25,000 proves me wrong."
+  }
+ ],
+ "sections": [
+  {
+   "id": "overnight",
+   "title": "What changed overnight",
+   "tone": "good",
+   "summary": "Mildly better news for India: US stocks rose and oil stayed calm, but US bond rates stayed high.",
+   "points": [
+    {
+     "tone": "good",
+     "text": "S&P 500 **+0.71%** and Nasdaq +0.63% in a short session, helped by the trade truce and AI hopes. US futures also rose about 0.7%."
+    },
+    {
+     "tone": "neutral",
+     "text": "Asia is quiet: Nikkei about **−0.4%** after Tokyo inflation hit 3.1%; China flat; Korea closed. I couldn't confirm a GIFT Nifty figure."
+    },
+    {
+     "tone": "good",
+     "text": "Brent crude was **flat** (about $88–91; sources differ). Oil not rising is good, since India imports most of its oil."
+    },
+    {
+     "tone": "bad",
+     "text": "The US 10-year bond rate stayed near **5.03%**. High US rates pull foreign money out of India. The rupee is weak at ₹92.8 per dollar."
+    },
+    {
+     "tone": "bad",
+     "text": "Indian shares in the US slipped: Wipro −1.4%, India ETF **−0.6%**, Infosys −0.3%. IT may stay weak on Monday."
+    }
+   ]
+  },
+  {
+   "id": "setup",
+   "title": "Bounce or continuation?",
+   "tone": "mixed",
+   "summary": "A small bounce is slightly more likely, probably capped near 25,400–25,500. Confidence is low.",
+   "points": [
+    {
+     "tone": "good",
+     "text": "For a bounce: Indian funds (DIIs) bought **119%** of what foreign funds (FIIs) sold, and US stocks rose overnight."
+    },
+    {
+     "tone": "good",
+     "text": "For a bounce: the put-call ratio (bets on a fall vs bets on a rise) is **0.74**, and 0.64 for this expiry. Near 0.7, many already expect a fall."
+    },
+    {
+     "tone": "bad",
+     "text": "For continuation: Nifty broke its last swing low (25,457), and FIIs added bets on a fall. Their share of bullish futures bets fell to **23.4%**."
+    },
+    {
+     "tone": "mixed",
+     "text": "The bounce case is weak: this was a 1% dip, not a crash. The fear gauge (VIX) fell, and FII positioning (23%) is far from the panic zone under 10%."
+    },
+    {
+     "tone": "neutral",
+     "text": "Proved wrong by a close **below 25,000**. A close above 25,500 means a stronger bounce than I expect."
+    }
+   ]
+  },
+  {
+   "id": "picture",
+   "title": "The big picture",
+   "tone": "mixed",
+   "summary": "Short-term weak, longer-term still up; the dashboard is neutral at +5.",
+   "points": [
+    {
+     "tone": "mixed",
+     "text": "Nifty is below its 20-day average (**25,743**) but above its 50-day (24,792) and 200-day (24,019) averages."
+    },
+    {
+     "tone": "bad",
+     "text": "Futures price fell 0.96% while open contracts stayed flat: a weak build-up of bets on a fall (score −0.63)."
+    },
+    {
+     "tone": "mixed",
+     "text": "The ceiling is **25,500** (most call bets) and the floor 25,000 (most put bets). Put sellers moved down from 25,400–25,500 to 24,800–24,900."
+    },
+    {
+     "tone": "mixed",
+     "text": "The dashboard reads new calls at 25,300–25,500 as buying (score +1.0). My read: on a down day they look more like a ceiling, so I trust that score less."
+    },
+    {
+     "tone": "good",
+     "text": "India VIX (fear gauge) is low at **12.7** and falling: no panic."
+    }
+   ]
+  },
+  {
+   "id": "investors",
+   "title": "What big investors are doing",
+   "tone": "mixed",
+   "summary": "Foreign funds sell and bet on a fall; Indian funds keep buying more.",
+   "points": [
+    {
+     "tone": "mixed",
+     "text": "Thursday: FIIs sold **₹1,855 crore**, below their usual daily size (about ₹3,140 crore). DIIs bought ₹2,211 crore."
+    },
+    {
+     "tone": "good",
+     "text": "December so far: FIIs −₹3,569 crore, DIIs **+₹38,146 crore**. Indian buying keeps cushioning dips."
+    },
+    {
+     "tone": "bad",
+     "text": "In index futures FIIs hold about **111,000** more bets on a fall than on a rise, and added puts in options: a cautious view."
+    },
+    {
+     "tone": "neutral",
+     "text": "In November FIIs bought **financial stocks** (₹83,318 crore) and sold capital goods and metals (NSDL)."
+    }
+   ]
+  },
+  {
+   "id": "world",
+   "title": "What the world is telling India",
+   "tone": "bad",
+   "summary": "High US rates and a strong dollar are the main worry; cheaper oil helps.",
+   "points": [
+    {
+     "tone": "bad",
+     "text": "Markets expect a Fed hike: 6-month US bills pay **4.66%** vs the Fed's 4.14%. Reports put January hike odds near 85%."
+    },
+    {
+     "tone": "bad",
+     "text": "The dollar index (106) is near its strongest of the year, which tends to weaken the rupee."
+    },
+    {
+     "tone": "good",
+     "text": "Brent is down about **14%** in 3 months, easing India's import bill."
+    },
+    {
+     "tone": "mixed",
+     "text": "The RBI raised its rate by 0.5% to **6%** on 4 Dec. Costlier loans can slow growth but support the rupee."
+    }
+   ]
+  },
+  {
+   "id": "results",
+   "title": "Company results",
+   "tone": "neutral",
+   "summary": "A quiet patch: no big company results.",
+   "points": [
+    {
+     "tone": "neutral",
+     "text": "No Nifty 50 company reported in the last 7 days; only small firms (Tilaknagar: profit **−58%**)."
+    },
+    {
+     "tone": "neutral",
+     "text": "The 14-day calendar has only small names (Vivimed 28 Dec, OYO 7 Jan)."
+    },
+    {
+     "tone": "mixed",
+     "text": "So global cues, FII flows and expiry will drive Monday. Watch IT after weak US-listed Infosys and Wipro."
+    }
+   ]
+  },
+  {
+   "id": "ahead",
+   "title": "What could change the picture",
+   "tone": "mixed",
+   "summary": "Tuesday's expiry first, then India inflation (12 Jan) and the Fed (28 Jan).",
+   "points": [
+    {
+     "tone": "mixed",
+     "text": "**Tue 29 Dec:** monthly expiry. Expect sharp swings near 25,000 and 25,500."
+    },
+    {
+     "tone": "bad",
+     "text": "**12 Jan:** India inflation. A high reading raises fear of more RBI hikes."
+    },
+    {
+     "tone": "bad",
+     "text": "**28 Jan:** Fed decision. A bigger hike or tough words would hurt India."
+    },
+    {
+     "tone": "neutral",
+     "text": "Three days of global news before Monday: check GIFT Nifty first."
+    }
+   ]
+  }
+ ],
+ "levels": {
+  "ceiling": 25500,
+  "floor": 25000,
+  "note": "A close above 25,500 would mean call writers are giving up and a bounce is real; a close below 25,000 would mean put writers are giving up and the fall could extend."
+ },
+ "watch": [
+  {
+   "time": "08:30",
+   "text": "Monday: GIFT Nifty and US futures. They show whether three days of global news changed the open."
+  },
+  {
+   "time": "09:15",
+   "text": "Monday open: can Nifty get back above 25,400–25,457, the old swing low? If not, rallies may be sold."
+  },
+  {
+   "time": "16:00",
+   "text": "Monday: India industrial output (IIP) data."
+  },
+  {
+   "time": "",
+   "text": "Monday evening: FII and DII cash figures. Watch whether DIIs keep absorbing FII selling."
+  },
+  {
+   "time": "15:30",
+   "text": "Tuesday 29 Dec: monthly expiry. Expect bigger swings near 25,000 and 25,500."
+  }
+ ],
+ "bottom_line": "Monday starts with mildly better global news but a weaker chart: Nifty broke its swing low, and foreign funds added bets on a fall. The dashboard is neutral (+5) with weak agreement, so I lean only slightly towards a small bounce, capped near 25,500. The main risk is high US rates and FII selling pushing Nifty to the 25,000 floor around Tuesday's expiry.",
+ "sources": [
+  {
+   "title": "Kotak Neo: Closing Bell, 24 Dec 2026 (Sensex and Nifty fall on Fed-hike worries)",
+   "url": "https://www.kotakneo.com/news/market-news/closing-bell-24-december-2026-sensex-and-nifty-50-tumble-ahead-of-christmas-close-in-negative-territory/"
+  },
+  {
+   "title": "Zee Business: what triggered selling before the Christmas break",
+   "url": "https://www.zeebiz.com/market-news/news-closing-bell-sensex-nifty-fall-sharply-ahead-of-christmas-break-what-triggered-selling-in-stock-market-407645"
+  },
+  {
+   "title": "AP via Yahoo Finance: how major US indexes fared, 24 Dec 2026",
+   "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-182648531.html"
+  },
+  {
+   "title": "AP via Local10: Wall Street ticks higher on China trade truce extension",
+   "url": "https://www.local10.com/business/2026/12/24/wall-street-ticks-higher-on-china-trade-truce-extension-ahead-of-holiday-weekend/"
+  },
+  {
+   "title": "Kaohoon: Nikkei slips as Tokyo inflation accelerates (25 Dec)",
+   "url": "https://www.kaohooninternational.com/markets/597173"
+  },
+  {
+   "title": "Finimize: Treasury yields hold steady with rate hikes in view",
+   "url": "https://finimize.com/content/treasury-yields-hold-steady-with-rate-hikes-in-view"
+  },
+  {
+   "title": "Moneylife: RBI raises repo rate by 50bps to 6%",
+   "url": "https://www.moneylife.in/article/rbi-raises-repo-rate-by-50bps-to-6-percentage-retains-calibrated-tightening-stance/82355.html"
+  },
+  {
+   "title": "Al Jazeera: Trump says US will extend trade truce with China",
+   "url": "https://www.aljazeera.com/news/2026/12/10/trump-says-us-will-extend-trade-truce-with-china"
+  },
+  {
+   "title": "Nifty Positioning Desk data files (NSE, NSDL, CNBC feeds), built 25 Dec 2026, 08:46 IST",
+   "url": "https://github.com/prathamgupta0051-arch/nifty-desk"
+  }
+ ]
+}
