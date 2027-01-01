@@ -1,0 +1,242 @@
+{
+ "version": 2,
+ "date": "2027-01-01",
+ "generated": "08:49 IST",
+ "headline": "A weak start to 2027 is likely: oil jumped, US bond rates rose and US stocks fell after India closed, and GIFT Nifty points to an open about 100 points lower.",
+ "mood": {
+  "label": "Negative",
+  "tone": "bad",
+  "confidence": "Low",
+  "why": "The dashboard's four checks add up to almost zero (bias −4, neutral), but the overnight news tilts today's session down. Overnight data as of 08:46 IST; the evening snapshot it compares against is from 28 Dec, so I used each market's own daily change."
+ },
+ "key_points": [
+  {
+   "tone": "bad",
+   "text": "Overnight, Brent crude rose **about 7%** to $90 and the US 10-year bond rate jumped to 5.20%. Both hurt India."
+  },
+  {
+   "tone": "bad",
+   "text": "GIFT Nifty was around **25,207** at 7:50 am, about 100 points below Nifty's 25,310 close. That points to a lower open."
+  },
+  {
+   "tone": "mixed",
+   "text": "My call: yesterday's 0.9% jump is **more likely to partly fade**, with low confidence. Thin holiday trading may keep moves small."
+  },
+  {
+   "tone": "mixed",
+   "text": "FIIs bought ₹1,493 crore of shares yesterday, but they also **added about 8,900 bets on a fall** in index futures. Foreign money is still cautious."
+  }
+ ],
+ "sections": [
+  {
+   "id": "overnight",
+   "title": "What changed overnight",
+   "tone": "bad",
+   "summary": "The night brought worse news for the Indian open, and it works against yesterday's rally.",
+   "points": [
+    {
+     "tone": "bad",
+     "text": "GIFT Nifty (Nifty traded overnight abroad) was near **25,207–25,221**, roughly 0.4% below Nifty's close. Analysts expect a cautious, lower start."
+    },
+    {
+     "tone": "bad",
+     "text": "The S&P 500 fell **0.9%** on 31 Dec on fears of US strikes on Iran and more Fed rate rises. US and most Asian markets are shut today."
+    },
+    {
+     "tone": "bad",
+     "text": "Brent closed at **$90.15**, up 6.9%, after fresh attacks on Saudi energy sites. Costlier oil raises India's import bill."
+    },
+    {
+     "tone": "bad",
+     "text": "The US 10-year bond rate rose **0.14 points** to 5.20%. Higher safe US returns tend to pull foreign money out of India."
+    }
+   ]
+  },
+  {
+   "id": "setup",
+   "title": "Bounce or continuation?",
+   "tone": "mixed",
+   "summary": "After yesterday's up day, I think a partial fade is more likely than a second day of gains, but confidence is low.",
+   "points": [
+    {
+     "tone": "bad",
+     "text": "For a fade: **fresh bad news** overnight, GIFT Nifty lower, and FIIs added bets on a fall even as Nifty rose."
+    },
+    {
+     "tone": "good",
+     "text": "For gains holding: FIIs and domestic funds **both bought** shares yesterday, in a broad rally."
+    },
+    {
+     "tone": "neutral",
+     "text": "Sentiment isn't stretched: the put-call ratio (bets on a fall vs a rise) is a normal **0.88**, and India VIX (expected swings) is a calm 13.4."
+    },
+    {
+     "tone": "mixed",
+     "text": "**What would prove me wrong:** Nifty back above 25,310 in the first hour, or oil dropping sharply."
+    }
+   ]
+  },
+  {
+   "id": "picture",
+   "title": "The big picture",
+   "tone": "mixed",
+   "summary": "The dashboard is neutral: price is in a range and the four checks cancel out.",
+   "points": [
+    {
+     "tone": "mixed",
+     "text": "Nifty at 25,310 is **below its 20-day average** (25,629) but above its 50- and 200-day averages: sideways."
+    },
+    {
+     "tone": "bad",
+     "text": "Options read bearish: traders bought puts at **25,000–25,100** as protection and sold calls at 25,600 and above."
+    },
+    {
+     "tone": "neutral",
+     "text": "Overall bias is **−4** on a −100 to +100 scale. Only 2 of 4 steps agree, so there's no clear direction. Option prices are mid-range."
+    }
+   ]
+  },
+  {
+   "id": "investors",
+   "title": "What big investors are doing",
+   "tone": "mixed",
+   "summary": "Both FIIs and domestic funds bought shares, but FIIs keep betting on a fall in futures.",
+   "points": [
+    {
+     "tone": "good",
+     "text": "On 31 Dec, FIIs bought a net **₹1,493 crore** of shares and domestic funds ₹1,283 crore."
+    },
+    {
+     "tone": "good",
+     "text": "In December, domestic funds bought **₹39,372 crore** against FIIs' ₹3,584 crore. Local money still does most of the buying."
+    },
+    {
+     "tone": "bad",
+     "text": "FIIs are only **21% long** in index futures and added about 8,900 net bets on a fall yesterday. That's low, but not the under-10% zone where forced bounces happen."
+    }
+   ]
+  },
+  {
+   "id": "world",
+   "title": "What the world is telling India",
+   "tone": "bad",
+   "summary": "Oil, US bond rates and the dollar are all moving against India right now.",
+   "points": [
+    {
+     "tone": "bad",
+     "text": "The Fed raised rates on 9 Dec to **4.00–4.25%** and expects more rises in 2027, keeping US returns high."
+    },
+    {
+     "tone": "bad",
+     "text": "The dollar index is up **2.4% in a month**. A strong dollar usually pulls money from markets like India."
+    },
+    {
+     "tone": "mixed",
+     "text": "Crude is still **5.8% lower than a month ago**, so the longer trend helps India even after last night's jump."
+    }
+   ]
+  },
+  {
+   "id": "results",
+   "title": "Company results",
+   "tone": "neutral",
+   "summary": "No big company reported this week; the results season starts in mid-January.",
+   "points": [
+    {
+     "tone": "neutral",
+     "text": "The 12 results filed in the last week are all **small companies**, none in the Nifty 50."
+    },
+    {
+     "tone": "neutral",
+     "text": "The big test is **12 Jan** (TCS, HCL Tech), then Infosys on 13 Jan."
+    },
+    {
+     "tone": "mixed",
+     "text": "Infosys's US shares rose 0.7% on 31 Dec, a small hint that IT sentiment is steady."
+    }
+   ]
+  },
+  {
+   "id": "ahead",
+   "title": "What could change the picture",
+   "tone": "mixed",
+   "summary": "Oil and the Middle East matter most this week; then results and India inflation on 12 Jan.",
+   "points": [
+    {
+     "tone": "bad",
+     "text": "Any **US strike on Iran** or more attacks on Gulf oil sites could lift crude and hit Indian stocks."
+    },
+    {
+     "tone": "mixed",
+     "text": "Weekly expiry on **5 Jan**: big call and put positions may hold Nifty between 25,000 and 25,500."
+    },
+    {
+     "tone": "mixed",
+     "text": "On **12 Jan**, India inflation and TCS results land together. High oil could push inflation up. The Fed decides on 28 Jan, RBI on 5 Feb."
+    }
+   ]
+  }
+ ],
+ "levels": {
+  "ceiling": 25500,
+  "floor": 25000,
+  "note": "A close above 25,500 would mean call sellers gave up and buyers are in control; a close below 25,000 (the floor moved down from 25,200) would open the way toward 24,800."
+ },
+ "watch": [
+  {
+   "time": "09:00",
+   "text": "Pre-open: check whether Nifty opens near GIFT Nifty's 25,210 or better."
+  },
+  {
+   "time": "09:15–10:15",
+   "text": "Does Nifty get back above yesterday's close of 25,310? If it does, the fade call is wrong."
+  },
+  {
+   "time": "",
+   "text": "Brent crude near $90: a further rise would weigh on oil companies, paints and airlines."
+  },
+  {
+   "time": "",
+   "text": "The 25,000 put floor: a break below it would change today's picture to clearly negative."
+  }
+ ],
+ "bottom_line": "The dashboard's own checks are neutral (bias −4), with Nifty stuck between 25,000 and 25,500. The overnight news is worse: oil up about 7%, US bond rates at 5.20%, US stocks down 0.9%, and GIFT Nifty about 100 points lower. My read is a soft, lower start that partly gives back yesterday's gain. Confidence is low because both FIIs and domestic funds bought yesterday; the main risk is oil cooling and buyers stepping in early.",
+ "sources": [
+  {
+   "title": "Business Standard: analysts flag cautious start to 2027, GIFT Nifty ~25,207",
+   "url": "https://www.business-standard.com/markets/news/nifty50-analysts-flag-a-cautious-start-to-new-year-2027-as-brent-soars-127010100067_1.html"
+  },
+  {
+   "title": "Quantsapp: GIFT Nifty live",
+   "url": "https://www.quantsapp.com/gift-nifty"
+  },
+  {
+   "title": "US market close, 31 Dec 2026",
+   "url": "https://ndaq.com/market-close-thursday-december-31-2026/"
+  },
+  {
+   "title": "US stocks close 2026 lower; 10-year yield 5.21%",
+   "url": "https://thecompanychronicle.com/story/stocks-close-sp500-down-0-9-percent-10-year-yield-5-21-oil-copper-december-31-2026"
+  },
+  {
+   "title": "AP via Washington Times: markets dip, oil soars, yields rise",
+   "url": "https://www.washingtontimes.com/news/2026/dec/31/markets-dip-oil-prices-soar-treasury-yields-rise-close-turbulent-year/"
+  },
+  {
+   "title": "CNBC: oil rises after fresh Houthi strikes on Riyadh",
+   "url": "https://cnbc.com/2026/12/31/oil-price-today-wti-brent-hormuz.html"
+  },
+  {
+   "title": "Business League: Sensex up 702, Nifty ends year at 25,309",
+   "url": "https://www.businessleague.in/sensex-climbs-702-points-nifty-ends-year-at-25309-on-strong-metal-and-realty-buying/"
+  },
+  {
+   "title": "Morningstar: Fed hikes for a second time this year",
+   "url": "https://www.morningstar.com/economy/fed-hikes-interest-rates-second-time-this-year-we-see-cut-2027"
+  },
+  {
+   "title": "NSE data via the Nifty Positioning Desk (published_data.json, published_context.json)",
+   "url": "https://www.nseindia.com/"
+  }
+ ]
+}
